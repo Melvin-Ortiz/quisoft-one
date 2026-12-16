@@ -61,6 +61,8 @@ export type BloquePruebaProducto = {
     cifras: Cifra[];
     fuente?: string;
     captura: Arte;
+    /** Telón de fondo de la escena (I03). */
+    fondo?: Arte;
     enlace?: EnlaceLlamado;
   };
 };
@@ -91,6 +93,10 @@ export type Sistema = {
   enlace: string;
   dispositivo: "escritorio" | "navegador" | "celular";
   captura: Arte;
+  /** Telón de fondo atmosférico de la escena (I08). */
+  fondo?: Arte;
+  /** Matiz de la escena, dentro de la paleta: azul, noche o acero. */
+  matiz?: "azul" | "noche" | "acero";
 };
 
 export type BloqueSistemas = {
@@ -98,9 +104,12 @@ export type BloqueSistemas = {
   datos: { rotulo?: string; titulo: string; bajada?: string; sistemas: Sistema[]; enlace?: EnlaceLlamado };
 };
 
+/** Fila de registro de ejemplo que se dibuja en código sobre la escena de constancia. */
+export type RegistroEjemplo = { hora: string; actor: string; accion: string };
+
 export type BloqueConstancia = {
   tipo: "constancia";
-  datos: { rotulo?: string; titular: string; texto: string; puntos?: string[]; arte: Arte };
+  datos: { rotulo?: string; titular: string; texto: string; puntos?: string[]; arte: Arte; registros?: RegistroEjemplo[]; registrosRotulo?: string };
 };
 
 export type Paquete = {
@@ -114,7 +123,7 @@ export type Paquete = {
 
 export type BloquePaquetes = {
   tipo: "paquetes";
-  datos: { rotulo?: string; titulo: string; bajada?: string; paquetes: Paquete[]; enlace?: EnlaceLlamado };
+  datos: { rotulo?: string; titulo: string; bajada?: string; paquetes: Paquete[]; enlace?: EnlaceLlamado; arte?: Arte };
 };
 
 export type Tarjeta = {
@@ -132,7 +141,7 @@ export type BloqueTarjetas = {
 
 export type BloqueLlamado = {
   tipo: "llamado";
-  datos: { titulo: string; texto?: string; boton: { texto: string; enlace: string } };
+  datos: { titulo: string; texto?: string; boton: { texto: string; enlace: string }; arte?: Arte };
 };
 
 export type BloqueTexto = {

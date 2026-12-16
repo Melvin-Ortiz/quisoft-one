@@ -74,6 +74,11 @@
           "texto": "Ver el caso MOFIS",
           "enlace": "/casos/mofis",
           "estilo": "secundario"
+        },
+        "fondo": {
+          "codigo": "I03",
+          "descripcion": "Fondo cinematográfico: hojas de vidrio como libros contables alineados, azul noche",
+          "pendiente": true
         }
       }
     },
@@ -155,7 +160,13 @@
             "captura": {
               "codigo": "C01",
               "descripcion": "Captura real de Koontar, con datos de ejemplo"
-            }
+            },
+            "fondo": {
+              "codigo": "I08-A",
+              "descripcion": "Telón atmosférico de Koontar",
+              "pendiente": true
+            },
+            "matiz": "azul"
           },
           {
             "nombre": "Viewi CRM",
@@ -167,7 +178,13 @@
             "captura": {
               "codigo": "C01",
               "descripcion": "Captura real de Viewi, con datos de ejemplo"
-            }
+            },
+            "fondo": {
+              "codigo": "I08-B",
+              "descripcion": "Telón atmosférico de Viewi CRM",
+              "pendiente": true
+            },
+            "matiz": "noche"
           },
           {
             "nombre": "Trakeo",
@@ -179,7 +196,13 @@
             "captura": {
               "codigo": "C01",
               "descripcion": "Captura real de Trakeo, con datos de ejemplo"
-            }
+            },
+            "fondo": {
+              "codigo": "I08-C",
+              "descripcion": "Telón atmosférico de Trakeo",
+              "pendiente": true
+            },
+            "matiz": "acero"
           }
         ],
         "enlace": {
@@ -199,7 +222,35 @@
         "arte": {
           "codigo": "I05",
           "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche"
-        }
+        },
+        "registrosRotulo": "Registro de ejemplo",
+        "registros": [
+          {
+            "hora": "09:14:02",
+            "actor": "Analista",
+            "accion": "Cargó el estado de cuenta de enero"
+          },
+          {
+            "hora": "09:14:41",
+            "actor": "Sistema",
+            "accion": "Conciliación automática: 312 de 318 partidas"
+          },
+          {
+            "hora": "09:22:10",
+            "actor": "Supervisora",
+            "accion": "Revisó 6 diferencias y las aprobó"
+          },
+          {
+            "hora": "09:22:58",
+            "actor": "Contabilidad",
+            "accion": "Cerró el periodo y generó el reporte"
+          },
+          {
+            "hora": "09:23:05",
+            "actor": "Sistema",
+            "accion": "Registró quién hizo cada cambio y cuándo"
+          }
+        ]
       }
     },
     {
@@ -254,6 +305,11 @@
           "texto": "Ver la tienda",
           "enlace": "/tienda",
           "estilo": "principal"
+        },
+        "arte": {
+          "codigo": "I09",
+          "descripcion": "Bodegón claro: caja blanca envuelta por el lazo",
+          "pendiente": true
         }
       }
     },
@@ -265,6 +321,11 @@
         "boton": {
           "texto": "Pide un diagnóstico",
           "enlace": "/solicitar"
+        },
+        "arte": {
+          "codigo": "I02",
+          "descripcion": "Lazo 3D ondulando a todo el ancho sobre azul noche",
+          "pendiente": true
         }
       }
     }

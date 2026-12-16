@@ -7,16 +7,18 @@ type Props = {
   tamanos?: string;
   /** Solo para lo primero que se ve (LCP): carga con prioridad. */
   prioridad?: boolean;
+  /** Rellena su contenedor (telón de fondo): la imagen recorta con object-fit y el marcador es atmosférico. */
+  llenar?: boolean;
 };
 
 /**
  * Pieza de arte: imagen en AVIF con WebP de respaldo y varios tamaños,
  * o un marcador gris con su código (doc 09 §4) mientras la pieza no existe.
  */
-export function Pieza({ arte, tamanos = "100vw", prioridad = false }: Props) {
+export function Pieza({ arte, tamanos = "100vw", prioridad = false, llenar = false }: Props) {
   const img = arte.imagen;
   return (
-    <div className={estilos.pieza}>
+    <div className={`${estilos.pieza} ${llenar ? estilos.llenar : ""}`}>
       {img ? (
         <picture>
           <source type="image/avif" sizes={tamanos} srcSet={img.anchos.map((w) => `${img.base}-${w}.avif ${w}w`).join(", ")} />
@@ -34,7 +36,7 @@ export function Pieza({ arte, tamanos = "100vw", prioridad = false }: Props) {
           />
         </picture>
       ) : (
-        <div className={estilos.marcador} role="img" aria-label={`Pieza pendiente ${arte.codigo}: ${arte.descripcion}`}>
+        <div className={`${estilos.marcador} ${llenar ? estilos.marcadorFondo : ""}`} role="img" aria-label={`Pieza pendiente ${arte.codigo}: ${arte.descripcion}`}>
           <span className={estilos.codigo}>{arte.codigo}</span>
           <span className={estilos.descripcion}>{arte.descripcion}</span>
         </div>

@@ -1,19 +1,26 @@
 import type { BloqueLlamado } from "./tipos";
 import { Boton } from "../componentes/Boton";
 import { Cinta } from "../componentes/Cinta";
-import estilos from "./inicio.module.css";
+import { Pieza } from "../componentes/Pieza";
+import inicio from "./inicio.module.css";
+import e from "./escenas.module.css";
 
-/** Llamado final: oscuro, con la cinta que termina en el botón. */
+/** Cierre: el lazo 3D ondulando a todo el ancho sobre azul noche y el llamado final encima. */
 export function Llamado({ datos }: { datos: BloqueLlamado["datos"] }) {
   return (
-    <section className={`${estilos.llamadoFinal} ${estilos.oscuro} ${estilos.ruido}`}>
-      <div className={estilos.llamadoCinta}>
+    <section className={`${e.cierre} ${inicio.oscuro} ${inicio.ruido}`}>
+      {datos.arte ? (
+        <div className={e.cierreFondo}>
+          <Pieza arte={datos.arte} llenar tamanos="100vw" />
+        </div>
+      ) : null}
+      <div className={e.cierreCinta}>
         <Cinta forma="onda" />
       </div>
-      <div className={`${estilos.interior} ${estilos.llamadoCuerpo}`} data-revelar>
-        <h2 className={estilos.titularGrande}>{datos.titulo}</h2>
-        {datos.texto ? <p className={estilos.bajadaSeccion}>{datos.texto}</p> : null}
-        <div className={`${estilos.llamados} ${estilos.centrado}`}>
+      <div className={`${inicio.interior} ${e.cierreCuerpo}`} data-revelar>
+        <h2 className={e.cierreTitular}>{datos.titulo}</h2>
+        {datos.texto ? <p className={inicio.bajadaSeccion}>{datos.texto}</p> : null}
+        <div className={`${inicio.llamados} ${inicio.centrado}`}>
           <Boton href={datos.boton.enlace}>{datos.boton.texto}</Boton>
         </div>
       </div>
