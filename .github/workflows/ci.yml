@@ -46,7 +46,14 @@ jobs:
           dotnet-version: "10.0.x"
       - run: dotnet restore
       - run: dotnet build --no-restore -c Release
+      - name: Trae PostgreSQL desde el espejo de Google (Docker Hub limita los pulls anónimos)
+        working-directory: .
+        run: |
+          for i in 1 2 3; do docker pull mirror.gcr.io/library/postgres:16-alpine && break; sleep 5; done
+          docker tag mirror.gcr.io/library/postgres:16-alpine postgres:16-alpine
       - name: Pruebas (levantan PostgreSQL en contenedor)
+        env:
+          TESTCONTAINERS_RYUK_DISABLED: "true"
         run: dotnet test --no-build -c Release
       - name: Las migraciones están al día con el modelo
         run: |
