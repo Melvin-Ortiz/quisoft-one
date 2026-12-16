@@ -10,14 +10,111 @@ export type EnlaceLlamado = {
   estilo?: "principal" | "secundario";
 };
 
+/**
+ * Imagen optimizada en varios tamaños. Para `base = "/marca/isotipo-3d-oscuro"` y `anchos = [480, 800]`
+ * el sitio pide `/marca/isotipo-3d-oscuro-480.avif` y `.webp` (y los de 800). El texto alternativo es obligatorio.
+ */
+export type ImagenWeb = {
+  base: string;
+  anchos: number[];
+  ancho: number;
+  alto: number;
+  alt: string;
+};
+
+/**
+ * Pieza de arte con su código del doc 09 §4 (I01, V01, C01…).
+ * Sin `imagen` se pinta un marcador gris con el código; con `pendiente` se muestra una nota
+ * de que la pieza definitiva aún no está integrada.
+ */
+export type Arte = {
+  codigo: string;
+  descripcion: string;
+  imagen?: ImagenWeb;
+  pendiente?: boolean;
+};
+
 export type BloqueHeroe = {
   tipo: "heroe";
-  datos: { titular: string; bajada: string; llamados: EnlaceLlamado[] };
+  datos: { rotulo?: string; titular: string; bajada: string; llamados: EnlaceLlamado[]; arte?: Arte };
 };
 
 export type BloquePrueba = {
   tipo: "prueba";
   datos: { texto: string; cifra?: string; fuente?: string };
+};
+
+/** Cifra grande. Con `valor` se anima un contador; con `texto` se muestra tal cual. */
+export type Cifra = {
+  valor?: number;
+  texto?: string;
+  unidad?: string;
+  etiqueta: string;
+};
+
+export type BloquePruebaProducto = {
+  tipo: "pruebaProducto";
+  datos: {
+    rotulo: string;
+    titular: string;
+    texto: string;
+    cifras: Cifra[];
+    fuente?: string;
+    captura: Arte;
+    enlace?: EnlaceLlamado;
+  };
+};
+
+export type Publico = {
+  etiqueta: string;
+  titulo: string;
+  texto: string;
+  puntos: string[];
+  prueba?: string;
+  enlace: string;
+  llamado: string;
+  arte: Arte;
+};
+
+export type BloquePublicos = {
+  tipo: "publicos";
+  datos: { rotulo?: string; titulo: string; bajada?: string; publicos: Publico[] };
+};
+
+export type EstadoSistema = "En producción" | "En vivo" | "En desarrollo" | "En diseño";
+
+export type Sistema = {
+  nombre: string;
+  familia: string;
+  estado: EstadoSistema;
+  linea: string;
+  enlace: string;
+  dispositivo: "escritorio" | "navegador" | "celular";
+  captura: Arte;
+};
+
+export type BloqueSistemas = {
+  tipo: "sistemas";
+  datos: { rotulo?: string; titulo: string; bajada?: string; sistemas: Sistema[]; enlace?: EnlaceLlamado };
+};
+
+export type BloqueConstancia = {
+  tipo: "constancia";
+  datos: { rotulo?: string; titular: string; texto: string; puntos: string[]; arte: Arte };
+};
+
+export type Paquete = {
+  codigo: string;
+  nombre: string;
+  para: string;
+  precio: string;
+  entrega: string;
+  enlace: string;
+};
+
+export type BloquePaquetes = {
+  tipo: "paquetes";
+  datos: { rotulo?: string; titulo: string; bajada?: string; paquetes: Paquete[]; enlace?: EnlaceLlamado };
 };
 
 export type Tarjeta = {
@@ -43,7 +140,17 @@ export type BloqueTexto = {
   datos: { titulo?: string; parrafos: string[] };
 };
 
-export type Bloque = BloqueHeroe | BloquePrueba | BloqueTarjetas | BloqueLlamado | BloqueTexto;
+export type Bloque =
+  | BloqueHeroe
+  | BloquePrueba
+  | BloquePruebaProducto
+  | BloquePublicos
+  | BloqueSistemas
+  | BloqueConstancia
+  | BloquePaquetes
+  | BloqueTarjetas
+  | BloqueLlamado
+  | BloqueTexto;
 
 export type TipoBloque = Bloque["tipo"];
 

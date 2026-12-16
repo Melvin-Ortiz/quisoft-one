@@ -1,0 +1,52 @@
+.pieza {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.imagen {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Marcador gris: ocupa el espacio de la pieza y dice cuál es. */
+.marcador {
+  width: 100%;
+  height: 100%;
+  min-height: 8rem;
+  display: grid;
+  place-content: center;
+  gap: var(--espacio-2);
+  text-align: center;
+  padding: var(--espacio-4);
+  background: repeating-linear-gradient(135deg, #4a5366 0 14px, #444d60 14px 28px);
+  color: #e6e9f0;
+}
+
+.codigo {
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-weight: 600;
+  font-size: var(--texto-lg);
+  letter-spacing: 0.06em;
+}
+
+.descripcion {
+  font-size: var(--texto-xs);
+  max-width: 28ch;
+  margin-inline: auto;
+  opacity: 0.85;
+}
+
+.aviso {
+  position: absolute;
+  inset-inline-start: 0;
+  bottom: 0;
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  background: #4a5366;
+  color: #e6e9f0;
+}

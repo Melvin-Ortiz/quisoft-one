@@ -1,6 +1,20 @@
 .encabezado {
+  /* Encabezado oscuro: acompaña el escenario del héroe */
+  --fondo: #0b1220;
+  --fondo-suave: #131c2e;
+  --texto: #eef1f6;
+  --borde: #26324a;
+  --enlace: #8fb0f0;
+  --acento: var(--azul-lazo-oscuro);
+  --acento-texto: #ffffff;
+  --foco: #8fb0f0;
+  position: sticky;
+  top: 0;
+  z-index: 20;
   border-bottom: 1px solid var(--borde);
-  background: var(--fondo);
+  background: rgb(11 18 32 / 0.94);
+  color: var(--texto);
+  backdrop-filter: blur(10px);
 }
 
 .interior {

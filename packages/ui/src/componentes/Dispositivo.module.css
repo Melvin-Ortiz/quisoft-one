@@ -1,0 +1,83 @@
+.marco {
+  margin: 0;
+  display: grid;
+  gap: var(--espacio-3);
+  justify-items: center;
+}
+
+.cuerpo {
+  width: 100%;
+  background: #0f1729;
+  border: 1px solid #26324a;
+  border-radius: 14px;
+  overflow: hidden;
+  /* Sombra larga y difusa solo en los marcos (doc 09 §3.2) */
+  box-shadow: 0 40px 80px -24px rgb(0 0 0 / 0.55), 0 12px 24px -12px rgb(0 0 0 / 0.4);
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  padding-inline: 12px;
+  background: #141d33;
+  border-bottom: 1px solid #26324a;
+}
+
+.barra i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #3a4560;
+}
+
+.direccion {
+  margin-inline-start: 10px;
+  flex: 1;
+  max-width: 55%;
+  height: 14px;
+  border-radius: 7px;
+  background: #0f1729;
+}
+
+.pantalla {
+  aspect-ratio: 16 / 10;
+  background: #0b1220;
+}
+
+.celular {
+  max-width: 15rem;
+}
+
+.celular .cuerpo {
+  border-radius: 34px;
+  border-width: 6px;
+  border-color: #1b2540;
+  position: relative;
+}
+
+.celular .pantalla {
+  aspect-ratio: 9 / 18;
+}
+
+.muesca {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  translate: -50% 0;
+  width: 28%;
+  height: 16px;
+  border-radius: 10px;
+  background: #0b1220;
+  z-index: 2;
+}
+
+.rotulo {
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-size: 0.6875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--texto-suave);
+  text-align: center;
+}

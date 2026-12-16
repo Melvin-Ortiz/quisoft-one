@@ -9,49 +9,172 @@
     {
       "tipo": "heroe",
       "datos": {
+        "rotulo": "Software a la medida · República Dominicana",
         "titular": "Lo que construimos funciona y se queda funcionando.",
         "bajada": "Software a la medida para empresas dominicanas. Entendemos tu proceso antes de escribir código, y cada sistema deja constancia de lo que pasa.",
         "llamados": [
           { "texto": "Pide un diagnóstico", "enlace": "/solicitar", "estilo": "principal" },
           { "texto": "Mira los sistemas", "enlace": "/productos", "estilo": "secundario" }
-        ]
+        ],
+        "arte": {
+          "codigo": "I01",
+          "descripcion": "Fotograma del héroe, isotipo 3D sobre azul noche",
+          "pendiente": true,
+          "imagen": {
+            "base": "/marca/isotipo-3d-oscuro",
+            "anchos": [480, 800],
+            "ancho": 800,
+            "alto": 800,
+            "alt": "Isotipo de Quisoft One: una Q con el mapa de República Dominicana y un lazo azul, blanco y rojo."
+          }
+        }
       }
     },
     {
-      "tipo": "prueba",
+      "tipo": "pruebaProducto",
       "datos": {
+        "rotulo": "MOFIS · En producción",
+        "titular": "De horas a minutos.",
         "texto": "Una de las fiduciarias más grandes del país usa MOFIS activamente. Sus conciliaciones pasaron de horas a minutos.",
-        "cifra": "De horas a minutos",
-        "fuente": "MOFIS, en producción desde marzo de 2026"
+        "cifras": [
+          { "valor": 11, "unidad": "meses", "etiqueta": "de desarrollo" },
+          { "valor": 15, "unidad": "usuarios", "etiqueta": "a la vez, con auditoría de concurrencia" },
+          { "texto": "Mar 2026", "etiqueta": "en producción, con uso diario" }
+        ],
+        "fuente": "MOFIS ERP, sistema de gestión para fiduciarias.",
+        "captura": {
+          "codigo": "C01",
+          "descripcion": "Captura real de MOFIS: conciliación bancaria, con datos de ejemplo"
+        },
+        "enlace": { "texto": "Ver el caso MOFIS", "enlace": "/casos/mofis", "estilo": "secundario" }
       }
     },
     {
-      "tipo": "tarjetas",
+      "tipo": "publicos",
       "datos": {
-        "titulo": "Para quién trabajamos",
-        "tarjetas": [
+        "rotulo": "Para quién trabajamos",
+        "titulo": "Cada negocio entra por su puerta.",
+        "bajada": "Tres formas de empezar, según el tamaño de tu operación y lo que te cuesta hoy un error.",
+        "publicos": [
           {
             "etiqueta": "Empresas",
             "titulo": "Sistemas para operaciones donde un error cuesta dinero.",
             "texto": "Si tu operación corre en un sistema viejo, en Excel o en un parche para la factura electrónica, lo ordenamos por etapas sin apagar lo que funciona.",
+            "puntos": [
+              "Diagnóstico pagado con alcance, arquitectura y precio cerrado de la primera fase.",
+              "Accesos por rol y registro de quién hizo qué y cuándo, listos para auditoría.",
+              "Facturación electrónica (e-CF) integrada con un proveedor certificado por la DGII."
+            ],
+            "prueba": "Prueba: MOFIS, en producción desde marzo de 2026.",
             "enlace": "/soluciones/empresas",
-            "llamado": "Agenda un diagnóstico"
+            "llamado": "Agenda un diagnóstico",
+            "arte": { "codigo": "I04-A", "descripcion": "Bodegón claro para empresas: libro mayor y papel alineado" }
           },
           {
             "etiqueta": "Firmas de servicios",
             "titulo": "Tu proceso, hecho sistema, sin perder tu forma de trabajar.",
             "texto": "Trabajamos con firmas que manejan dinero y documentos de terceros. Empezamos por un módulo chico y crecemos contigo.",
+            "puntos": [
+              "Conciliaciones, cartas, estados de cuenta y reportes que hoy haces a mano, hechos por el sistema.",
+              "IA que lee facturas y documentos, siempre con revisión de tu equipo.",
+              "Tus datos son tuyos: respaldos, accesos con registro y entrega completa si decides irte."
+            ],
+            "prueba": "Prueba: MOFIS en una fiduciaria y el sitio de CN Asesoría Contable.",
             "enlace": "/soluciones/firmas",
-            "llamado": "Cuéntanos tu proceso"
+            "llamado": "Cuéntanos tu proceso",
+            "arte": { "codigo": "I04-B", "descripcion": "Bodegón claro para firmas: carpetas blancas en fila" }
           },
           {
             "etiqueta": "Pymes y emprendedores",
             "titulo": "Empieza hoy, con precio y alcance claros.",
             "texto": "Paquetes cerrados para vender por WhatsApp, llevar tu negocio en orden y estar listo para la factura electrónica.",
+            "puntos": [
+              "Precio fijo publicado, sin sorpresas.",
+              "Entrega en 5 a 15 días hábiles, según el paquete.",
+              "Cuando tu negocio crezca, el sistema crece contigo."
+            ],
+            "prueba": "Prueba: Koontar en vivo y los sistemas de comercio de Quisoft (Viewi, Trakeo).",
             "enlace": "/soluciones/pymes",
-            "llamado": "Ver paquetes"
+            "llamado": "Ver paquetes",
+            "arte": { "codigo": "I04-C", "descripcion": "Bodegón claro para pymes: caja blanca con cinta" }
           }
         ]
+      }
+    },
+    {
+      "tipo": "sistemas",
+      "datos": {
+        "rotulo": "Sistemas",
+        "titulo": "Lo que ya construimos.",
+        "bajada": "Cada sistema muestra su estado real. Nada en desarrollo se presenta como disponible.",
+        "sistemas": [
+          {
+            "nombre": "MOFIS ERP",
+            "familia": "Fiduciarios y contables",
+            "estado": "En producción",
+            "linea": "El sistema completo de gestión que una fiduciaria usa a diario para contabilidad, cobros, pagos, impuestos y conciliación.",
+            "enlace": "/productos/mofis",
+            "dispositivo": "escritorio",
+            "captura": { "codigo": "C01", "descripcion": "Captura real de MOFIS, con datos de ejemplo" }
+          },
+          {
+            "nombre": "Koontar",
+            "familia": "Finanzas personales",
+            "estado": "En vivo",
+            "linea": "Finanzas personales para República Dominicana: presupuesto, metas, deudas, inversiones y el SAN dominicano.",
+            "enlace": "/productos/koontar",
+            "dispositivo": "navegador",
+            "captura": { "codigo": "C01", "descripcion": "Captura real de Koontar, con datos de ejemplo" }
+          },
+          {
+            "nombre": "Viewi CRM",
+            "familia": "Comercio y pedidos",
+            "estado": "En desarrollo",
+            "linea": "Ventas por WhatsApp, pedidos y entregas en un solo lugar, con panel, portal y app del mensajero.",
+            "enlace": "/productos/viewi",
+            "dispositivo": "escritorio",
+            "captura": { "codigo": "C01", "descripcion": "Captura real de Viewi, con datos de ejemplo" }
+          },
+          {
+            "nombre": "Trakeo",
+            "familia": "Comercio y pedidos",
+            "estado": "En desarrollo",
+            "linea": "Seguimiento de pedidos en 8 estados, con una instancia propia por negocio.",
+            "enlace": "/productos/trakeo",
+            "dispositivo": "celular",
+            "captura": { "codigo": "C01", "descripcion": "Captura real de Trakeo, con datos de ejemplo" }
+          }
+        ],
+        "enlace": { "texto": "Ver todos los sistemas", "enlace": "/productos", "estilo": "secundario" }
+      }
+    },
+    {
+      "tipo": "constancia",
+      "datos": {
+        "rotulo": "Constancia",
+        "titular": "Cada acción queda registrada.",
+        "texto": "Todo sistema que construimos registra quién hizo qué y cuándo. Cuando alguien pregunta, la respuesta está ahí.",
+        "puntos": [
+          "Accesos por rol y registro de quién hizo qué y cuándo, listos para auditoría.",
+          "Tus datos son tuyos: respaldos, accesos con registro y entrega completa si decides irte."
+        ],
+        "arte": { "codigo": "I05", "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche" }
+      }
+    },
+    {
+      "tipo": "paquetes",
+      "datos": {
+        "rotulo": "Paquetes",
+        "titulo": "Paquetes con precio y alcance claros.",
+        "bajada": "Para pymes y emprendedores que quieren empezar hoy. Sabes qué recibes, cuánto cuesta y cuándo te lo entregamos.",
+        "paquetes": [
+          { "codigo": "C1", "nombre": "WhatsApp en Orden", "para": "Para quien vende por WhatsApp personal.", "precio": "RD$9,900", "entrega": "5 días hábiles", "enlace": "/tienda/c1" },
+          { "codigo": "C2", "nombre": "WhatsApp que Vende", "para": "Para negocios con más de 30 chats al día.", "precio": "RD$29,900", "entrega": "10 días hábiles", "enlace": "/tienda/c2" },
+          { "codigo": "C3", "nombre": "Control del Negocio", "para": "Para quien lleva ventas en cuaderno o Excel.", "precio": "RD$35,000", "entrega": "15 días hábiles", "enlace": "/tienda/c3" },
+          { "codigo": "C4", "nombre": "Listo para e-CF", "para": "Para pequeños negocios que facturarán electrónico.", "precio": "RD$9,900", "entrega": "5 días hábiles", "enlace": "/tienda/c4" },
+          { "codigo": "C5", "nombre": "Presencia que Vende", "para": "Para negocios sin presencia en Google.", "precio": "RD$22,000", "entrega": "10 días hábiles", "enlace": "/tienda/c5" }
+        ],
+        "enlace": { "texto": "Ver la tienda", "enlace": "/tienda", "estilo": "principal" }
       }
     },
     {

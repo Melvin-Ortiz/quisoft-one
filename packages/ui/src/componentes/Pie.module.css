@@ -1,7 +1,11 @@
 .pie {
+  --fondo: #0b1220;
+  --texto: #eef1f6;
+  --texto-suave: #a9b3c5;
+  --borde: #26324a;
   border-top: 1px solid var(--borde);
-  background: var(--fondo-suave);
-  margin-top: var(--espacio-24);
+  background: var(--fondo);
+  color: var(--texto);
 }
 
 .interior {

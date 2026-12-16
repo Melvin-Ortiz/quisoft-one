@@ -1,0 +1,32 @@
+.cinta {
+  display: block;
+  width: 100%;
+  height: 120px;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.cinta :global(.cinta-traza) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: butt;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.azul { color: var(--azul-lazo-oscuro); }
+.blanco { color: #ffffff; }
+.rojo { color: var(--rojo-detalle); }
+
+.claro .azul { color: var(--azul-q); }
+.claro .blanco { color: #c3cde0; }
+
+.ramas {
+  height: 150px;
+}
+
+@media (max-width: 63.99rem) {
+  .ramas {
+    display: none;
+  }
+}
