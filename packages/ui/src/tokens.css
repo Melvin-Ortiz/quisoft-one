@@ -151,13 +151,6 @@ a {
   content: counter(cuenta);
 }
 
-@keyframes subir {
-  from {
-    opacity: 0;
-    translate: 0 16px;
-  }
-}
-
 @keyframes contar {
   from {
     --n: 0;
@@ -170,23 +163,48 @@ a {
   }
 }
 
+@keyframes trazar {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+/*
+ * Revelado por tiempo: un script mínimo en el sitio marca <html class="js"> y agrega data-visto
+ * cuando el elemento entra en pantalla. Sin JavaScript, todo se ve desde el inicio.
+ */
+.js [data-revelar] {
+  opacity: 0;
+  translate: 0 16px;
+  transition: opacity 500ms cubic-bezier(0.2, 0.7, 0.2, 1), translate 500ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: calc(var(--i, 0) * 60ms);
+}
+
+.js [data-revelar][data-visto] {
+  opacity: 1;
+  translate: 0 0;
+}
+
+/* Contador: 900 ms, una sola vez, cuando su bloque aparece */
+.js .contador {
+  animation: contar 900ms ease-out both paused;
+}
+
+.js [data-visto] .contador {
+  animation-play-state: running;
+}
+
+/* Cinta y hilo: ligados al desplazamiento, donde el navegador lo permita */
 @supports (animation-timeline: view()) {
-  [data-revelar] {
-    animation: subir 1ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
-    animation-timeline: view();
-    /* Escalonado de 60 ms aproximado: cada elemento arranca un poco después */
-    animation-range: entry calc(var(--i, 0) * 4%) entry calc(38% + var(--i, 0) * 4%);
-  }
-
-  .contador {
-    animation: contar 1ms ease-out both;
-    animation-timeline: view();
-    animation-range: entry 10% entry 90%;
-  }
-
   .cinta-traza {
     animation: dibujar 1ms linear both;
     animation-timeline: view();
     animation-range: entry 0% cover 55%;
+  }
+
+  [class*="hilo"]::after {
+    animation: trazar 1ms linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 40%;
   }
 }

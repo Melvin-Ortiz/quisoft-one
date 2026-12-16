@@ -86,22 +86,33 @@
 
 .heroeRejilla {
   display: grid;
-  gap: var(--espacio-8);
+  gap: var(--espacio-6);
   align-items: center;
 }
 
 .heroeArte {
   order: -1;
-  width: min(72vw, 19rem);
+  width: min(52vw, 13rem);
   margin-inline: auto;
 }
 
 .titularHeroe {
-  font-size: clamp(2.5rem, 1rem + 4.2vw, 4.25rem);
+  font-size: clamp(2.125rem, 1.4rem + 3.2vw, 3.75rem);
   font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.04;
-  max-width: 19ch;
+  line-height: 1.05;
+  max-width: 26ch;
+  text-wrap: balance;
+}
+
+.heroePrueba {
+  margin-top: var(--espacio-8);
+  padding-top: var(--espacio-4);
+  border-top: 1px solid var(--borde);
+  max-width: 34rem;
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-size: var(--texto-sm);
+  color: var(--texto-suave);
 }
 
 .bajadaHeroe {
@@ -119,7 +130,7 @@
 
 @media (min-width: 64rem) {
   .heroeRejilla {
-    grid-template-columns: 7fr 5fr;
+    grid-template-columns: 8fr 4fr;
     gap: var(--espacio-12);
     min-height: 34rem;
   }
@@ -127,7 +138,7 @@
   .heroeArte {
     order: 0;
     width: 100%;
-    max-width: 30rem;
+    max-width: 26rem;
     margin-inline: auto 0;
   }
 }
@@ -184,6 +195,7 @@
 @media (min-width: 64rem) {
   .pruebaRejilla {
     grid-template-columns: 6fr 6fr;
+    gap: var(--espacio-16);
   }
 }
 
@@ -210,17 +222,20 @@
 .cifraValor {
   margin: 0;
   font-family: var(--fuente-mono, ui-monospace, monospace);
-  font-weight: 600;
-  font-size: clamp(1.75rem, 1.2rem + 1.2vw, 2.5rem);
+  font-weight: 500;
+  font-size: clamp(3rem, 1.6rem + 3.6vw, 4.5rem);
   white-space: nowrap;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  line-height: 1;
+  letter-spacing: -0.04em;
 }
 
 .cifraUnidad {
-  font-size: var(--texto-base);
-  color: var(--texto-suave);
-  font-weight: 400;
+  display: block;
+  margin-top: var(--espacio-1);
+  font-size: var(--texto-sm);
+  letter-spacing: 0;
+  color: var(--enlace);
+  font-weight: 500;
 }
 
 @media (min-width: 40rem) {
@@ -339,18 +354,6 @@
   text-decoration: underline;
 }
 
-@media (min-width: 48rem) and (max-width: 63.99rem) {
-  .publico {
-    grid-template-columns: 2fr 3fr;
-    grid-template-rows: auto;
-  }
-
-  .publicoArte {
-    aspect-ratio: auto;
-    min-height: 100%;
-  }
-}
-
 @media (min-width: 64rem) {
   .publicos {
     grid-template-columns: repeat(3, 1fr);
@@ -377,7 +380,7 @@
 }
 
 .sistema > figure {
-  align-self: center;
+  align-self: start;
   width: 100%;
 }
 
@@ -390,6 +393,27 @@
 .sistema_celular > figure {
   max-width: 11rem;
   margin-inline: auto;
+  align-self: center;
+}
+
+/* El primer sistema es el principal: ocupa la fila completa, con el marco grande */
+@media (min-width: 64rem) {
+  .sistema:first-child {
+    grid-column: 1 / -1;
+    grid-template-columns: 7fr 5fr;
+    grid-template-rows: auto;
+    align-items: center;
+    gap: var(--espacio-12);
+    padding: var(--espacio-8);
+  }
+
+  .sistema:first-child .tituloTarjeta {
+    font-size: var(--texto-xl);
+  }
+
+  .sistema:first-child .textoTarjeta {
+    font-size: var(--texto-base);
+  }
 }
 
 .sistemaTexto {
@@ -400,7 +424,7 @@
 
 .estado {
   font-family: var(--fuente-mono, ui-monospace, monospace);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.08em;
@@ -425,7 +449,7 @@
 }
 
 /* ---------- Constancia ---------- */
-.seccionOscura + .constancia {
+.constancia + .seccionClara {
   padding-top: 0;
 }
 
@@ -475,11 +499,16 @@
   color: var(--enlace);
 }
 
+.paqueteNombre {
+  min-height: 2.6em;
+  align-content: start;
+}
+
 .precio {
   font-family: var(--fuente-mono, ui-monospace, monospace);
-  font-weight: 600;
-  font-size: 1.5rem;
-  letter-spacing: -0.02em;
+  font-weight: 500;
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
   margin-top: auto;
 }
 
@@ -514,9 +543,7 @@
 /* ---------- Llamado final ---------- */
 .llamadoFinal {
   padding-bottom: clamp(4rem, 3rem + 5vw, 8rem);
-  background:
-    radial-gradient(50rem 24rem at 50% 110%, rgb(59 111 212 / 0.16), transparent 70%),
-    var(--fondo);
+  background: var(--fondo);
 }
 
 .llamadoCinta {
@@ -531,4 +558,31 @@
 
 .llamadoCuerpo .bajadaSeccion {
   margin-inline: auto;
+}
+
+/* ---------- Hilo: la cinta baja por el margen izquierdo y une las secciones (doc 09 §3.1) ---------- */
+.hilo {
+  position: relative;
+}
+
+.hilo::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: 10px;
+  width: 6px;
+  pointer-events: none;
+  background: linear-gradient(90deg, var(--azul-lazo-oscuro) 0 42%, var(--franja-blanca) 42% 75%, var(--rojo-detalle) 75%);
+  transform-origin: top;
+}
+
+.claro.hilo::after {
+  background: linear-gradient(90deg, var(--azul-q) 0 42%, var(--franja-blanca) 42% 75%, var(--rojo-detalle) 75%);
+}
+
+@media (min-width: 64rem) {
+  .hilo::after {
+    inset-inline-start: 14px;
+  }
 }

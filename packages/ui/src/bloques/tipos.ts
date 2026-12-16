@@ -36,7 +36,7 @@ export type Arte = {
 
 export type BloqueHeroe = {
   tipo: "heroe";
-  datos: { rotulo?: string; titular: string; bajada: string; llamados: EnlaceLlamado[]; arte?: Arte };
+  datos: { rotulo?: string; titular: string; bajada: string; llamados: EnlaceLlamado[]; prueba?: string; arte?: Arte };
 };
 
 export type BloquePrueba = {
@@ -100,7 +100,7 @@ export type BloqueSistemas = {
 
 export type BloqueConstancia = {
   tipo: "constancia";
-  datos: { rotulo?: string; titular: string; texto: string; puntos: string[]; arte: Arte };
+  datos: { rotulo?: string; titular: string; texto: string; puntos?: string[]; arte: Arte };
 };
 
 export type Paquete = {

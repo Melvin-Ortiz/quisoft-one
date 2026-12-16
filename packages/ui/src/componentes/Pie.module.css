@@ -16,8 +16,23 @@
   gap: var(--espacio-6);
 }
 
+.bloqueMarca {
+  display: grid;
+  gap: var(--espacio-3);
+}
+
 .marca {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
   font-weight: 800;
+  font-size: var(--texto-lg);
+}
+
+.descripcion {
+  color: var(--texto-suave);
+  font-size: var(--texto-sm);
+  max-width: 34rem;
 }
 
 .interior ul {
@@ -26,10 +41,13 @@
   margin: 0;
   display: flex;
   flex-wrap: wrap;
-  gap: var(--espacio-4) var(--espacio-6);
+  gap: 0 var(--espacio-6);
 }
 
 .interior a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   color: var(--texto-suave);
   text-decoration: none;
   font-size: var(--texto-sm);

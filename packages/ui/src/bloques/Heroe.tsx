@@ -23,6 +23,7 @@ export function Heroe({ datos, esPrincipal }: { datos: BloqueHeroe["datos"]; esP
               ))}
             </div>
           ) : null}
+          {datos.prueba ? <p className={estilos.heroePrueba}>{datos.prueba}</p> : null}
         </div>
         {datos.arte ? (
           <div className={estilos.heroeArte}>

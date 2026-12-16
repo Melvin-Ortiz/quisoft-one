@@ -41,9 +41,9 @@
 .aviso {
   position: absolute;
   inset-inline-start: 0;
-  bottom: 0;
+  top: 0;
   font-family: var(--fuente-mono, ui-monospace, monospace);
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   letter-spacing: 0.04em;
   padding: 0.25rem 0.5rem;
   border-radius: 6px;

@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "@quisoft/ui/tokens.css";
 import { mono, texto } from "@/lib/fuentes";
+import { scriptRevelar } from "@/lib/revelar";
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITIO_URL ?? "http://localhost:3000"),
@@ -17,7 +18,10 @@ export const viewport: Viewport = {
 /** Raíz mínima: no lee la API, para que el build no dependa de ella. */
 export default function Raiz({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es-DO" className={`${texto.variable} ${mono.variable}`}>
+    <html lang="es-DO" className={`${texto.variable} ${mono.variable}`} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: scriptRevelar }} />
+      </head>
       <body>{children}</body>
     </html>
   );

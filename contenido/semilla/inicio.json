@@ -13,8 +13,16 @@
         "titular": "Lo que construimos funciona y se queda funcionando.",
         "bajada": "Software a la medida para empresas dominicanas. Entendemos tu proceso antes de escribir código, y cada sistema deja constancia de lo que pasa.",
         "llamados": [
-          { "texto": "Pide un diagnóstico", "enlace": "/solicitar", "estilo": "principal" },
-          { "texto": "Mira los sistemas", "enlace": "/productos", "estilo": "secundario" }
+          {
+            "texto": "Pide un diagnóstico",
+            "enlace": "/solicitar",
+            "estilo": "principal"
+          },
+          {
+            "texto": "Mira los sistemas",
+            "enlace": "/productos",
+            "estilo": "secundario"
+          }
         ],
         "arte": {
           "codigo": "I01",
@@ -22,12 +30,16 @@
           "pendiente": true,
           "imagen": {
             "base": "/marca/isotipo-3d-oscuro",
-            "anchos": [480, 800],
+            "anchos": [
+              480,
+              800
+            ],
             "ancho": 800,
             "alto": 800,
             "alt": "Isotipo de Quisoft One: una Q con el mapa de República Dominicana y un lazo azul, blanco y rojo."
           }
-        }
+        },
+        "prueba": "MOFIS · en producción desde marzo de 2026 · 15 usuarios a la vez"
       }
     },
     {
@@ -37,16 +49,32 @@
         "titular": "De horas a minutos.",
         "texto": "Una de las fiduciarias más grandes del país usa MOFIS activamente. Sus conciliaciones pasaron de horas a minutos.",
         "cifras": [
-          { "valor": 11, "unidad": "meses", "etiqueta": "de desarrollo" },
-          { "valor": 15, "unidad": "usuarios", "etiqueta": "a la vez, con auditoría de concurrencia" },
-          { "texto": "Mar 2026", "etiqueta": "en producción, con uso diario" }
+          {
+            "valor": 11,
+            "unidad": "meses",
+            "etiqueta": "de desarrollo"
+          },
+          {
+            "valor": 15,
+            "unidad": "usuarios",
+            "etiqueta": "a la vez, con auditoría de concurrencia"
+          },
+          {
+            "texto": "2026",
+            "unidad": "desde marzo",
+            "etiqueta": "en producción, con uso diario"
+          }
         ],
         "fuente": "MOFIS ERP, sistema de gestión para fiduciarias.",
         "captura": {
           "codigo": "C01",
           "descripcion": "Captura real de MOFIS: conciliación bancaria, con datos de ejemplo"
         },
-        "enlace": { "texto": "Ver el caso MOFIS", "enlace": "/casos/mofis", "estilo": "secundario" }
+        "enlace": {
+          "texto": "Ver el caso MOFIS",
+          "enlace": "/casos/mofis",
+          "estilo": "secundario"
+        }
       }
     },
     {
@@ -68,7 +96,10 @@
             "prueba": "Prueba: MOFIS, en producción desde marzo de 2026.",
             "enlace": "/soluciones/empresas",
             "llamado": "Agenda un diagnóstico",
-            "arte": { "codigo": "I04-A", "descripcion": "Bodegón claro para empresas: libro mayor y papel alineado" }
+            "arte": {
+              "codigo": "I04-A",
+              "descripcion": "Bodegón claro para empresas: libro mayor y papel alineado"
+            }
           },
           {
             "etiqueta": "Firmas de servicios",
@@ -82,7 +113,10 @@
             "prueba": "Prueba: MOFIS en una fiduciaria y el sitio de CN Asesoría Contable.",
             "enlace": "/soluciones/firmas",
             "llamado": "Cuéntanos tu proceso",
-            "arte": { "codigo": "I04-B", "descripcion": "Bodegón claro para firmas: carpetas blancas en fila" }
+            "arte": {
+              "codigo": "I04-B",
+              "descripcion": "Bodegón claro para firmas: carpetas blancas en fila"
+            }
           },
           {
             "etiqueta": "Pymes y emprendedores",
@@ -96,7 +130,10 @@
             "prueba": "Prueba: Koontar en vivo y los sistemas de comercio de Quisoft (Viewi, Trakeo).",
             "enlace": "/soluciones/pymes",
             "llamado": "Ver paquetes",
-            "arte": { "codigo": "I04-C", "descripcion": "Bodegón claro para pymes: caja blanca con cinta" }
+            "arte": {
+              "codigo": "I04-C",
+              "descripcion": "Bodegón claro para pymes: caja blanca con cinta"
+            }
           }
         ]
       }
@@ -109,22 +146,16 @@
         "bajada": "Cada sistema muestra su estado real. Nada en desarrollo se presenta como disponible.",
         "sistemas": [
           {
-            "nombre": "MOFIS ERP",
-            "familia": "Fiduciarios y contables",
-            "estado": "En producción",
-            "linea": "El sistema completo de gestión que una fiduciaria usa a diario para contabilidad, cobros, pagos, impuestos y conciliación.",
-            "enlace": "/productos/mofis",
-            "dispositivo": "escritorio",
-            "captura": { "codigo": "C01", "descripcion": "Captura real de MOFIS, con datos de ejemplo" }
-          },
-          {
             "nombre": "Koontar",
             "familia": "Finanzas personales",
             "estado": "En vivo",
             "linea": "Finanzas personales para República Dominicana: presupuesto, metas, deudas, inversiones y el SAN dominicano.",
             "enlace": "/productos/koontar",
             "dispositivo": "navegador",
-            "captura": { "codigo": "C01", "descripcion": "Captura real de Koontar, con datos de ejemplo" }
+            "captura": {
+              "codigo": "C01",
+              "descripcion": "Captura real de Koontar, con datos de ejemplo"
+            }
           },
           {
             "nombre": "Viewi CRM",
@@ -133,7 +164,10 @@
             "linea": "Ventas por WhatsApp, pedidos y entregas en un solo lugar, con panel, portal y app del mensajero.",
             "enlace": "/productos/viewi",
             "dispositivo": "escritorio",
-            "captura": { "codigo": "C01", "descripcion": "Captura real de Viewi, con datos de ejemplo" }
+            "captura": {
+              "codigo": "C01",
+              "descripcion": "Captura real de Viewi, con datos de ejemplo"
+            }
           },
           {
             "nombre": "Trakeo",
@@ -142,10 +176,17 @@
             "linea": "Seguimiento de pedidos en 8 estados, con una instancia propia por negocio.",
             "enlace": "/productos/trakeo",
             "dispositivo": "celular",
-            "captura": { "codigo": "C01", "descripcion": "Captura real de Trakeo, con datos de ejemplo" }
+            "captura": {
+              "codigo": "C01",
+              "descripcion": "Captura real de Trakeo, con datos de ejemplo"
+            }
           }
         ],
-        "enlace": { "texto": "Ver todos los sistemas", "enlace": "/productos", "estilo": "secundario" }
+        "enlace": {
+          "texto": "Ver todos los sistemas",
+          "enlace": "/productos",
+          "estilo": "secundario"
+        }
       }
     },
     {
@@ -154,11 +195,11 @@
         "rotulo": "Constancia",
         "titular": "Cada acción queda registrada.",
         "texto": "Todo sistema que construimos registra quién hizo qué y cuándo. Cuando alguien pregunta, la respuesta está ahí.",
-        "puntos": [
-          "Accesos por rol y registro de quién hizo qué y cuándo, listos para auditoría.",
-          "Tus datos son tuyos: respaldos, accesos con registro y entrega completa si decides irte."
-        ],
-        "arte": { "codigo": "I05", "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche" }
+        "puntos": [],
+        "arte": {
+          "codigo": "I05",
+          "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche"
+        }
       }
     },
     {
@@ -168,13 +209,52 @@
         "titulo": "Paquetes con precio y alcance claros.",
         "bajada": "Para pymes y emprendedores que quieren empezar hoy. Sabes qué recibes, cuánto cuesta y cuándo te lo entregamos.",
         "paquetes": [
-          { "codigo": "C1", "nombre": "WhatsApp en Orden", "para": "Para quien vende por WhatsApp personal.", "precio": "RD$9,900", "entrega": "5 días hábiles", "enlace": "/tienda/c1" },
-          { "codigo": "C2", "nombre": "WhatsApp que Vende", "para": "Para negocios con más de 30 chats al día.", "precio": "RD$29,900", "entrega": "10 días hábiles", "enlace": "/tienda/c2" },
-          { "codigo": "C3", "nombre": "Control del Negocio", "para": "Para quien lleva ventas en cuaderno o Excel.", "precio": "RD$35,000", "entrega": "15 días hábiles", "enlace": "/tienda/c3" },
-          { "codigo": "C4", "nombre": "Listo para e-CF", "para": "Para pequeños negocios que facturarán electrónico.", "precio": "RD$9,900", "entrega": "5 días hábiles", "enlace": "/tienda/c4" },
-          { "codigo": "C5", "nombre": "Presencia que Vende", "para": "Para negocios sin presencia en Google.", "precio": "RD$22,000", "entrega": "10 días hábiles", "enlace": "/tienda/c5" }
+          {
+            "codigo": "C1",
+            "nombre": "WhatsApp en Orden",
+            "para": "Para quien vende por WhatsApp personal.",
+            "precio": "RD$9,900",
+            "entrega": "5 días hábiles",
+            "enlace": "/tienda/c1"
+          },
+          {
+            "codigo": "C2",
+            "nombre": "WhatsApp que Vende",
+            "para": "Para negocios con más de 30 chats al día.",
+            "precio": "RD$29,900",
+            "entrega": "10 días hábiles",
+            "enlace": "/tienda/c2"
+          },
+          {
+            "codigo": "C3",
+            "nombre": "Control del Negocio",
+            "para": "Para quien lleva ventas en cuaderno o Excel.",
+            "precio": "RD$35,000",
+            "entrega": "15 días hábiles",
+            "enlace": "/tienda/c3"
+          },
+          {
+            "codigo": "C4",
+            "nombre": "Listo para e-CF",
+            "para": "Para pequeños negocios que facturarán electrónico.",
+            "precio": "RD$9,900",
+            "entrega": "5 días hábiles",
+            "enlace": "/tienda/c4"
+          },
+          {
+            "codigo": "C5",
+            "nombre": "Presencia que Vende",
+            "para": "Para negocios sin presencia en Google.",
+            "precio": "RD$22,000",
+            "entrega": "10 días hábiles",
+            "enlace": "/tienda/c5"
+          }
         ],
-        "enlace": { "texto": "Ver la tienda", "enlace": "/tienda", "estilo": "principal" }
+        "enlace": {
+          "texto": "Ver la tienda",
+          "enlace": "/tienda",
+          "estilo": "principal"
+        }
       }
     },
     {
@@ -182,7 +262,10 @@
       "datos": {
         "titulo": "Cuéntanos qué proceso te quita más tiempo.",
         "texto": "El diagnóstico sale con alcance, arquitectura y precio cerrado de la primera fase.",
-        "boton": { "texto": "Pide un diagnóstico", "enlace": "/solicitar" }
+        "boton": {
+          "texto": "Pide un diagnóstico",
+          "enlace": "/solicitar"
+        }
       }
     }
   ]

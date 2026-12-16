@@ -7,12 +7,13 @@ type Props = {
 };
 
 /* Cada trazo es una franja del lazo: azul, blanco y rojo, en ese orden y con el rojo lo más fino. */
-const ONDA = "M-40 96 C 180 10, 420 10, 660 78 S 1100 150, 1480 56";
+const ONDA = "M1480 40 C 1180 150, 900 150, 640 90 S 160 20, 14 160";
+/* Ramas en coordenadas del contenedor (1104 de ancho): caen al centro de cada tarjeta de público. */
 const RAMAS = [
-  "M720 -4 L 720 44",
-  "M720 44 C 720 96, 344 80, 344 164",
-  "M720 44 L 720 164",
-  "M720 44 C 720 96, 1096 80, 1096 164",
+  "M552 -4 L 552 40",
+  "M552 40 C 552 96, 176 70, 176 150",
+  "M552 40 L 552 150",
+  "M552 40 C 552 96, 928 70, 928 150",
 ];
 
 /**
@@ -29,8 +30,8 @@ export function Cinta({ forma, tono = "oscuro" }: Props) {
   return (
     <svg
       className={`${estilos.cinta} ${estilos[forma]} ${tono === "claro" ? estilos.claro : ""}`}
-      viewBox="0 0 1440 170"
-      preserveAspectRatio="xMidYMid slice"
+      viewBox={forma === "onda" ? "0 0 1440 170" : "0 0 1104 150"}
+      preserveAspectRatio={forma === "onda" ? "xMinYMid slice" : "none"}
       aria-hidden="true"
       focusable="false"
     >

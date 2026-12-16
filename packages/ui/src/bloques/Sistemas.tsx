@@ -9,7 +9,7 @@ const claseEstado = { "En producción": "vivo", "En vivo": "vivo", "En desarroll
 /** Sistemas destacados con su estado visible: nada en desarrollo se presenta como disponible (doc 07 §6). */
 export function Sistemas({ datos }: { datos: BloqueSistemas["datos"] }) {
   return (
-    <section className={`${estilos.seccionOscura} ${estilos.oscuro} ${estilos.ruido}`}>
+    <section className={`${estilos.seccionOscura} ${estilos.oscuro} ${estilos.ruido} ${estilos.hilo}`}>
       <div className={estilos.interior}>
         <div className={estilos.encabezadoSeccion} data-revelar>
           {datos.rotulo ? <p className={estilos.rotulo}>{datos.rotulo}</p> : null}

@@ -24,7 +24,7 @@ export function Cifras({ cifras }: { cifras: Cifra[] }) {
             ) : (
               c.texto
             )}
-            {c.unidad ? <span className={estilos.cifraUnidad}> {c.unidad}</span> : null}
+            {c.unidad ? <span className={estilos.cifraUnidad}>{c.unidad}</span> : null}
           </dd>
         </div>
       ))}

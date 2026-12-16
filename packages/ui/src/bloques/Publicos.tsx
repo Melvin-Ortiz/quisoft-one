@@ -6,7 +6,7 @@ import estilos from "./inicio.module.css";
 /** Los tres públicos, cada uno con su escena y su prueba. La cinta se abre en tres ramas hacia ellos. */
 export function Publicos({ datos }: { datos: BloquePublicos["datos"] }) {
   return (
-    <section className={`${estilos.seccionClara} ${estilos.claro}`}>
+    <section className={`${estilos.seccionClara} ${estilos.claro} ${estilos.hilo}`}>
       <div className={estilos.interior}>
         <div className={estilos.encabezadoSeccion} data-revelar>
           {datos.rotulo ? <p className={estilos.rotulo}>{datos.rotulo}</p> : null}

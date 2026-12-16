@@ -5,7 +5,7 @@ import estilos from "./inicio.module.css";
 /** Paquetes C: precio fijo publicado y fecha de entrega. Son datos del panel, no del código. */
 export function Paquetes({ datos }: { datos: BloquePaquetes["datos"] }) {
   return (
-    <section className={`${estilos.seccionClara} ${estilos.claro}`}>
+    <section className={`${estilos.seccionClara} ${estilos.claro} ${estilos.hilo}`}>
       <div className={estilos.interior}>
         <div className={estilos.encabezadoSeccion} data-revelar>
           {datos.rotulo ? <p className={estilos.rotulo}>{datos.rotulo}</p> : null}
@@ -15,8 +15,7 @@ export function Paquetes({ datos }: { datos: BloquePaquetes["datos"] }) {
         <ul className={estilos.paquetes}>
           {datos.paquetes.map((p, i) => (
             <li key={p.codigo} className={estilos.paquete} data-revelar style={{ "--i": i } as React.CSSProperties}>
-              <p className={estilos.paqueteCodigo}>{p.codigo}</p>
-              <h3 className={estilos.tituloTarjeta}>{p.nombre}</h3>
+              <h3 className={`${estilos.tituloTarjeta} ${estilos.paqueteNombre}`}>{p.nombre}</h3>
               <p className={estilos.textoTarjeta}>{p.para}</p>
               <p className={estilos.precio}>{p.precio}</p>
               <p className={estilos.entrega}>Entrega en {p.entrega}</p>

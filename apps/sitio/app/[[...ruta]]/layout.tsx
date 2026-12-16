@@ -23,7 +23,13 @@ export default async function Marco({ children }: { children: React.ReactNode })
         llamado={llamado[0]}
       />
       <main id="contenido">{children}</main>
-      <Pie nombre={NOMBRE} enlaces={pie} nota="Santo Domingo, República Dominicana." />
+      <Pie
+        nombre={NOMBRE}
+        logo={{ src: "/marca/isotipo-plano-oscuro-64.png", ancho: 28, alto: 28 }}
+        descripcion="Software a la medida para empresas dominicanas. Cada sistema deja constancia de lo que pasa."
+        enlaces={pie}
+        nota="Santo Domingo, República Dominicana."
+      />
     </>
   );
 }

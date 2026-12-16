@@ -8,7 +8,7 @@ import estilos from "./inicio.module.css";
 /** Prueba con producto: el resultado, sus cifras y una captura real del sistema. */
 export function PruebaProducto({ datos }: { datos: BloquePruebaProducto["datos"] }) {
   return (
-    <section className={`${estilos.seccionOscura} ${estilos.oscuro} ${estilos.ruido} ${estilos.prueba}`} aria-label="Prueba">
+    <section className={`${estilos.seccionOscura} ${estilos.oscuro} ${estilos.ruido} ${estilos.prueba} ${estilos.hilo}`} aria-label="Prueba">
       <div className={`${estilos.interior} ${estilos.pruebaRejilla}`}>
         <div className={estilos.pruebaTexto} data-revelar>
           <p className={estilos.rotulo}>{datos.rotulo}</p>
