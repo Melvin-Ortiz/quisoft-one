@@ -1,0 +1,29 @@
+[
+  {
+    "clave": "principal",
+    "elementos": [
+      { "texto": "Servicios", "enlace": "/servicios" },
+      { "texto": "Soluciones", "enlace": "/soluciones" },
+      { "texto": "Productos", "enlace": "/productos" },
+      { "texto": "Tienda", "enlace": "/tienda" },
+      { "texto": "Casos", "enlace": "/casos" },
+      { "texto": "Blog", "enlace": "/blog" },
+      { "texto": "Empresa", "enlace": "/empresa" }
+    ]
+  },
+  {
+    "clave": "llamado",
+    "elementos": [{ "texto": "Pide un diagnóstico", "enlace": "/solicitar" }]
+  },
+  {
+    "clave": "pie",
+    "elementos": [
+      { "texto": "Servicios", "enlace": "/servicios" },
+      { "texto": "Productos", "enlace": "/productos" },
+      { "texto": "Tienda", "enlace": "/tienda" },
+      { "texto": "Empresa", "enlace": "/empresa" },
+      { "texto": "Términos de uso", "enlace": "/legal/terminos" },
+      { "texto": "Privacidad", "enlace": "/legal/privacidad" }
+    ]
+  }
+]

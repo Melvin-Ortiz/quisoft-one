@@ -1,0 +1,79 @@
+name: Integración
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: Sitio, panel y sistema de diseño
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm build
+      - name: Presupuesto de peso de Inicio (doc 08 §4.3)
+        env:
+          USAR_SEMILLA: "1"
+          API_URL: http://localhost:9
+        run: |
+          cp -r apps/sitio/.next/static apps/sitio/.next/standalone/apps/sitio/.next/static
+          PORT=3000 node apps/sitio/.next/standalone/apps/sitio/server.js &
+          for i in $(seq 1 30); do curl -sf localhost:3000/ >/dev/null && break; sleep 1; done
+          node scripts/peso-js.mjs http://localhost:3000/
+
+  api:
+    name: API y pruebas contra PostgreSQL
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: api
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "10.0.x"
+      - run: dotnet restore
+      - run: dotnet build --no-restore -c Release
+      - name: Pruebas (levantan PostgreSQL en contenedor)
+        run: dotnet test --no-build -c Release
+      - name: Las migraciones están al día con el modelo
+        run: |
+          dotnet tool restore
+          dotnet ef migrations has-pending-model-changes -p src/Modulos/QuisoftOne.Contenido -s src/Modulos/QuisoftOne.Contenido
+
+  imagenes:
+    name: Imágenes de contenedor
+    runs-on: ubuntu-latest
+    needs: [web, api]
+    strategy:
+      matrix:
+        include:
+          - nombre: sitio
+            archivo: apps/sitio/Dockerfile
+          - nombre: panel
+            archivo: apps/panel/Dockerfile
+          - nombre: api
+            archivo: api/Dockerfile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: ${{ matrix.archivo }}
+          push: false
+          tags: quisoft-${{ matrix.nombre }}:${{ github.sha }}
+          cache-from: type=gha,scope=${{ matrix.nombre }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.nombre }}

@@ -1,0 +1,132 @@
+/*
+ * Tokens del sistema de diseño de Quisoft One.
+ * Colores: tabla única del kit de marca (doc 07, sección 8).
+ * Tipografía: Plus Jakarta Sans (texto) e IBM Plex Mono (cifras y código).
+ * Las fuentes las carga cada app con next/font y exponen --fuente-texto y --fuente-mono.
+ */
+:root {
+  /* Marca */
+  --azul-noche: #0b1220;
+  --azul-bandera: #0a2a6b;
+  --azul-q: #143fa3;
+  --azul-lazo-oscuro: #3b6fd4;
+  --rojo-detalle: #ce1126;
+  --blanco: #ffffff;
+  --gris-claro: #f4f5f7;
+
+  /* Tema claro (por defecto) */
+  --fondo: var(--blanco);
+  --fondo-suave: var(--gris-claro);
+  --texto: var(--azul-noche);
+  --texto-suave: #4a5468;
+  --borde: #dfe3ea;
+  --acento: var(--azul-bandera);
+  --acento-texto: var(--blanco);
+  --enlace: var(--azul-q);
+  --foco: var(--azul-q);
+
+  /* Escala */
+  --radio: 10px;
+  --radio-grande: 18px;
+  --espacio-1: 0.25rem;
+  --espacio-2: 0.5rem;
+  --espacio-3: 0.75rem;
+  --espacio-4: 1rem;
+  --espacio-6: 1.5rem;
+  --espacio-8: 2rem;
+  --espacio-12: 3rem;
+  --espacio-16: 4rem;
+  --espacio-24: 6rem;
+  --ancho-max: 72rem;
+
+  --texto-xs: 0.8125rem;
+  --texto-sm: 0.9375rem;
+  --texto-base: 1.0625rem;
+  --texto-lg: 1.25rem;
+  --texto-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --texto-2xl: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-tema="claro"]) {
+    --fondo: var(--azul-noche);
+    --fondo-suave: #131c2e;
+    --texto: #eef1f6;
+    --texto-suave: #a9b3c5;
+    --borde: #26324a;
+    --acento: var(--azul-lazo-oscuro);
+    --enlace: #8fb0f0;
+    --foco: #8fb0f0;
+  }
+}
+
+:root[data-tema="oscuro"] {
+  --fondo: var(--azul-noche);
+  --fondo-suave: #131c2e;
+  --texto: #eef1f6;
+  --texto-suave: #a9b3c5;
+  --borde: #26324a;
+  --acento: var(--azul-lazo-oscuro);
+  --enlace: #8fb0f0;
+  --foco: #8fb0f0;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--texto);
+  font-family: var(--fuente-texto, system-ui, sans-serif);
+  font-size: var(--texto-base);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+  text-wrap: balance;
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+a {
+  color: var(--enlace);
+}
+
+:focus-visible {
+  outline: 3px solid var(--foco);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

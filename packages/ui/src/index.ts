@@ -1,0 +1,11 @@
+export * from "./bloques/tipos";
+export { Bloques } from "./bloques/Bloques";
+export { Heroe } from "./bloques/Heroe";
+export { Prueba } from "./bloques/Prueba";
+export { Tarjetas } from "./bloques/Tarjetas";
+export { Llamado } from "./bloques/Llamado";
+export { Texto } from "./bloques/Texto";
+export { Boton } from "./componentes/Boton";
+export { Contenedor } from "./componentes/Contenedor";
+export { Encabezado, type ElementoMenu } from "./componentes/Encabezado";
+export { Pie } from "./componentes/Pie";

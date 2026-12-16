@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/QuisoftOne.Api/QuisoftOne.Api.csproj" />
+    <Project Path="src/QuisoftOne.Compartido/QuisoftOne.Compartido.csproj" />
+  </Folder>
+  <Folder Name="/src/Modulos/">
+    <Project Path="src/Modulos/QuisoftOne.Contenido/QuisoftOne.Contenido.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/QuisoftOne.Pruebas/QuisoftOne.Pruebas.csproj" />
+  </Folder>
+</Solution>

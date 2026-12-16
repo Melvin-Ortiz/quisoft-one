@@ -1,0 +1,66 @@
+{
+  "slug": "inicio",
+  "titulo": "Inicio",
+  "seo": {
+    "titulo": "Quisoft One: software a la medida para empresas dominicanas",
+    "descripcion": "Entendemos tu proceso antes de escribir código, y cada sistema deja constancia de lo que pasa."
+  },
+  "bloques": [
+    {
+      "tipo": "heroe",
+      "datos": {
+        "titular": "Lo que construimos funciona y se queda funcionando.",
+        "bajada": "Software a la medida para empresas dominicanas. Entendemos tu proceso antes de escribir código, y cada sistema deja constancia de lo que pasa.",
+        "llamados": [
+          { "texto": "Pide un diagnóstico", "enlace": "/solicitar", "estilo": "principal" },
+          { "texto": "Mira los sistemas", "enlace": "/productos", "estilo": "secundario" }
+        ]
+      }
+    },
+    {
+      "tipo": "prueba",
+      "datos": {
+        "texto": "Una de las fiduciarias más grandes del país usa MOFIS activamente. Sus conciliaciones pasaron de horas a minutos.",
+        "cifra": "De horas a minutos",
+        "fuente": "MOFIS, en producción desde marzo de 2026"
+      }
+    },
+    {
+      "tipo": "tarjetas",
+      "datos": {
+        "titulo": "Para quién trabajamos",
+        "tarjetas": [
+          {
+            "etiqueta": "Empresas",
+            "titulo": "Sistemas para operaciones donde un error cuesta dinero.",
+            "texto": "Si tu operación corre en un sistema viejo, en Excel o en un parche para la factura electrónica, lo ordenamos por etapas sin apagar lo que funciona.",
+            "enlace": "/soluciones/empresas",
+            "llamado": "Agenda un diagnóstico"
+          },
+          {
+            "etiqueta": "Firmas de servicios",
+            "titulo": "Tu proceso, hecho sistema, sin perder tu forma de trabajar.",
+            "texto": "Trabajamos con firmas que manejan dinero y documentos de terceros. Empezamos por un módulo chico y crecemos contigo.",
+            "enlace": "/soluciones/firmas",
+            "llamado": "Cuéntanos tu proceso"
+          },
+          {
+            "etiqueta": "Pymes y emprendedores",
+            "titulo": "Empieza hoy, con precio y alcance claros.",
+            "texto": "Paquetes cerrados para vender por WhatsApp, llevar tu negocio en orden y estar listo para la factura electrónica.",
+            "enlace": "/soluciones/pymes",
+            "llamado": "Ver paquetes"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "llamado",
+      "datos": {
+        "titulo": "Cuéntanos qué proceso te quita más tiempo.",
+        "texto": "El diagnóstico sale con alcance, arquitectura y precio cerrado de la primera fase.",
+        "boton": { "texto": "Pide un diagnóstico", "enlace": "/solicitar" }
+      }
+    }
+  ]
+}

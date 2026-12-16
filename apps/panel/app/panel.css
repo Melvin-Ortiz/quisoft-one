@@ -1,0 +1,83 @@
+.panel {
+  display: grid;
+  grid-template-columns: 15rem 1fr;
+  min-height: 100vh;
+}
+
+.lateral {
+  background: var(--azul-noche);
+  color: #eef1f6;
+  padding: var(--espacio-6);
+}
+
+.lateral .marca {
+  font-weight: 800;
+  margin-bottom: var(--espacio-8);
+}
+
+.lateral ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: var(--espacio-2);
+}
+
+.lateral a {
+  color: #cfd7e6;
+  text-decoration: none;
+}
+
+.lateral a:hover {
+  color: #fff;
+}
+
+.principal {
+  padding: var(--espacio-8);
+  display: grid;
+  align-content: start;
+  gap: var(--espacio-6);
+}
+
+.aviso {
+  padding: var(--espacio-4);
+  border-radius: var(--radio);
+  background: var(--fondo-suave);
+  border: 1px solid var(--borde);
+  font-size: var(--texto-sm);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--texto-sm);
+}
+
+th,
+td {
+  text-align: left;
+  padding: var(--espacio-3);
+  border-bottom: 1px solid var(--borde);
+}
+
+.estado {
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-size: var(--texto-xs);
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: var(--espacio-2) var(--espacio-4);
+  border-radius: var(--radio);
+  border: 0;
+  background: var(--acento);
+  color: var(--acento-texto);
+  cursor: pointer;
+}
+
+@media (max-width: 48rem) {
+  .panel {
+    grid-template-columns: 1fr;
+  }
+}

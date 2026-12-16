@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Módulo Contenido: páginas por bloques, menús (y luego blog, activos, promociones). Esquema "contenido". -->
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <ProjectReference Include="..\..\QuisoftOne.Compartido\QuisoftOne.Compartido.csproj" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\..\..\..\contenido\semilla\*.json" Link="semilla\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="QuisoftOne.Pruebas" />
+  </ItemGroup>
+</Project>
