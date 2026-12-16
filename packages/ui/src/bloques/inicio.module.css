@@ -113,6 +113,7 @@
   font-family: var(--fuente-mono, ui-monospace, monospace);
   font-size: var(--texto-sm);
   color: var(--texto-suave);
+  text-wrap: balance;
 }
 
 .bajadaHeroe {
@@ -156,16 +157,16 @@
 }
 
 .titularSeccion {
-  font-size: clamp(2rem, 1.2rem + 2.4vw, 3rem);
+  font-size: clamp(2rem, 1.2rem + 2.6vw, 3.25rem);
   font-weight: 800;
   letter-spacing: -0.03em;
 }
 
 .titularGrande {
-  font-size: clamp(2.25rem, 1rem + 3.6vw, 4rem);
+  font-size: clamp(2rem, 1.2rem + 2.6vw, 3.25rem);
   font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.05;
+  line-height: 1.08;
 }
 
 .bajadaSeccion {
@@ -332,6 +333,7 @@
 }
 
 .publicoPrueba {
+  margin-top: auto;
   font-family: var(--fuente-mono, ui-monospace, monospace);
   font-size: var(--texto-xs);
   color: var(--texto-suave);
@@ -340,7 +342,7 @@
 }
 
 .enlaceTarjeta {
-  margin-top: auto;
+  margin-top: 0;
   font-weight: 600;
   font-size: var(--texto-sm);
   text-decoration: none;
@@ -399,7 +401,6 @@
 /* El primer sistema es el principal: ocupa la fila completa, con el marco grande */
 @media (min-width: 64rem) {
   .sistema:first-child {
-    grid-column: 1 / -1;
     grid-template-columns: 7fr 5fr;
     grid-template-rows: auto;
     align-items: center;
@@ -440,6 +441,10 @@
 @media (min-width: 48rem) {
   .sistemas {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sistema:first-child {
+    grid-column: 1 / -1;
   }
 
   .sistema {
@@ -488,7 +493,7 @@
   padding: var(--espacio-6);
   border: 1px solid var(--borde);
   border-radius: var(--radio-grande);
-  background: var(--fondo);
+  background: var(--fondo-suave);
 }
 
 .paqueteCodigo {
@@ -500,7 +505,6 @@
 }
 
 .paqueteNombre {
-  min-height: 2.6em;
   align-content: start;
 }
 
@@ -537,6 +541,14 @@
 
   .paquete {
     padding: var(--espacio-4);
+  }
+
+  .paqueteNombre {
+    min-height: 2.6em;
+  }
+
+  .paquete .textoTarjeta {
+    min-height: 4.8em;
   }
 }
 

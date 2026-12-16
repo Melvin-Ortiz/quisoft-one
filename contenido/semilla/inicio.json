@@ -57,7 +57,7 @@
           {
             "valor": 15,
             "unidad": "usuarios",
-            "etiqueta": "a la vez, con auditoría de concurrencia"
+            "etiqueta": "a la vez, con auditoría"
           },
           {
             "texto": "2026",
