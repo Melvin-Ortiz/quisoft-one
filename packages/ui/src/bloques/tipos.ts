@@ -34,9 +34,16 @@ export type Arte = {
   pendiente?: boolean;
 };
 
+/** Escenario de fondo de una escena, con versión de escritorio y de celular (la Q y el texto van en código encima). */
+export type Escenario = {
+  codigo: string;
+  escritorio: ImagenWeb;
+  movil: ImagenWeb;
+};
+
 export type BloqueHeroe = {
   tipo: "heroe";
-  datos: { rotulo?: string; titular: string; bajada: string; llamados: EnlaceLlamado[]; prueba?: string; arte?: Arte };
+  datos: { rotulo?: string; titular: string; bajada: string; llamados: EnlaceLlamado[]; prueba?: string; arte?: Arte; escenario?: Escenario };
 };
 
 export type BloquePrueba = {

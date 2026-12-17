@@ -27,7 +27,6 @@
         "arte": {
           "codigo": "I01",
           "descripcion": "Fotograma del héroe, isotipo 3D sobre azul noche",
-          "pendiente": true,
           "imagen": {
             "base": "/marca/isotipo-3d-oscuro",
             "anchos": [
@@ -38,6 +37,11 @@
             "alto": 800,
             "alt": "Isotipo de Quisoft One: una Q con el mapa de República Dominicana y un lazo azul, blanco y rojo."
           }
+        },
+        "escenario": {
+          "codigo": "I01",
+          "escritorio": { "base": "/arte/i01-oscuro-escritorio", "anchos": [768, 1344], "ancho": 1344, "alto": 756, "alt": "" },
+          "movil": { "base": "/arte/i01-oscuro-movil", "anchos": [600, 895], "ancho": 895, "alto": 1120, "alt": "" }
         },
         "prueba": "MOFIS · en producción desde marzo de 2026 · 15 usuarios a la vez"
       }
