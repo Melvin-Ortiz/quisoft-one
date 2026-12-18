@@ -40,8 +40,26 @@
         },
         "escenario": {
           "codigo": "I01",
-          "escritorio": { "base": "/arte/i01-oscuro-escritorio", "anchos": [768, 1344], "ancho": 1344, "alto": 756, "alt": "" },
-          "movil": { "base": "/arte/i01-oscuro-movil", "anchos": [600, 895], "ancho": 895, "alto": 1120, "alt": "" }
+          "escritorio": {
+            "base": "/arte/i01-oscuro-escritorio",
+            "anchos": [
+              768,
+              1344
+            ],
+            "ancho": 1344,
+            "alto": 756,
+            "alt": ""
+          },
+          "movil": {
+            "base": "/arte/i01-oscuro-movil",
+            "anchos": [
+              600,
+              895
+            ],
+            "ancho": 895,
+            "alto": 1120,
+            "alt": ""
+          }
         },
         "prueba": "MOFIS · en producción desde marzo de 2026 · 15 usuarios a la vez"
       }
@@ -82,7 +100,16 @@
         "fondo": {
           "codigo": "I03",
           "descripcion": "Fondo cinematográfico: hojas de vidrio como libros contables alineados, azul noche",
-          "pendiente": true
+          "imagen": {
+            "base": "/arte/i03-oscuro",
+            "anchos": [
+              768,
+              1280
+            ],
+            "ancho": 1280,
+            "alto": 800,
+            "alt": "Borde de un bloque enorme de papel contable con un lazo azul, blanco y rojo entre dos hojas."
+          }
         }
       }
     },
@@ -107,7 +134,17 @@
             "llamado": "Agenda un diagnóstico",
             "arte": {
               "codigo": "I04-A",
-              "descripcion": "Bodegón claro para empresas: libro mayor y papel alineado"
+              "descripcion": "Bodegón claro para empresas: libro mayor y papel alineado",
+              "imagen": {
+                "base": "/arte/i04-a-claro",
+                "anchos": [
+                  600,
+                  895
+                ],
+                "ancho": 895,
+                "alto": 1120,
+                "alt": "Tres libros mayores azules apilados en escalera con un lazo tricolor cayendo por los escalones."
+              }
             }
           },
           {
@@ -124,7 +161,17 @@
             "llamado": "Cuéntanos tu proceso",
             "arte": {
               "codigo": "I04-B",
-              "descripcion": "Bodegón claro para firmas: carpetas blancas en fila"
+              "descripcion": "Bodegón claro para firmas: carpetas blancas en fila",
+              "imagen": {
+                "base": "/arte/i04-b-claro",
+                "anchos": [
+                  600,
+                  895
+                ],
+                "ancho": 895,
+                "alto": 1120,
+                "alt": "Hilera de carpetas blancas de archivo con una adelantada y atada con un lazo tricolor."
+              }
             }
           },
           {
@@ -141,7 +188,17 @@
             "llamado": "Ver paquetes",
             "arte": {
               "codigo": "I04-C",
-              "descripcion": "Bodegón claro para pymes: caja blanca con cinta"
+              "descripcion": "Bodegón claro para pymes: caja blanca con cinta",
+              "imagen": {
+                "base": "/arte/i04-c-claro",
+                "anchos": [
+                  600,
+                  895
+                ],
+                "ancho": 895,
+                "alto": 1120,
+                "alt": "Caja blanca de archivo rodeada por una banda de lazo tricolor, junto a tarjetas y un lino."
+              }
             }
           }
         ]
@@ -168,7 +225,16 @@
             "fondo": {
               "codigo": "I08-A",
               "descripcion": "Telón atmosférico de Koontar",
-              "pendiente": true
+              "imagen": {
+                "base": "/arte/i08-a-oscuro",
+                "anchos": [
+                  768,
+                  1344
+                ],
+                "ancho": 1344,
+                "alto": 756,
+                "alt": "Placas azules escalonadas como un gráfico de barras con un lazo tricolor recorriéndolas."
+              }
             },
             "matiz": "azul"
           },
@@ -186,7 +252,16 @@
             "fondo": {
               "codigo": "I08-B",
               "descripcion": "Telón atmosférico de Viewi CRM",
-              "pendiente": true
+              "imagen": {
+                "base": "/arte/i08-b-oscuro",
+                "anchos": [
+                  768,
+                  1344
+                ],
+                "ancho": 1344,
+                "alto": 756,
+                "alt": "Arcos de yeso azul con un lazo tricolor ondulando por el piso."
+              }
             },
             "matiz": "noche"
           },
@@ -204,7 +279,16 @@
             "fondo": {
               "codigo": "I08-C",
               "descripcion": "Telón atmosférico de Trakeo",
-              "pendiente": true
+              "imagen": {
+                "base": "/arte/i08-c-oscuro",
+                "anchos": [
+                  768,
+                  1344
+                ],
+                "ancho": 1344,
+                "alto": 756,
+                "alt": "Camino de ocho marcadores de acero unidos por un lazo tricolor."
+              }
             },
             "matiz": "acero"
           }
@@ -225,7 +309,17 @@
         "puntos": [],
         "arte": {
           "codigo": "I05",
-          "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche"
+          "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche",
+          "imagen": {
+            "base": "/arte/i05-oscuro",
+            "anchos": [
+              768,
+              1344
+            ],
+            "ancho": 1344,
+            "alto": 756,
+            "alt": "Hilera de bloques de vidrio esmerilado recorrida por un lazo tricolor en perspectiva."
+          }
         },
         "registrosRotulo": "Registro de ejemplo",
         "registros": [
@@ -313,7 +407,16 @@
         "arte": {
           "codigo": "I09",
           "descripcion": "Bodegón claro: caja blanca envuelta por el lazo",
-          "pendiente": true
+          "imagen": {
+            "base": "/arte/i09-claro",
+            "anchos": [
+              600,
+              895
+            ],
+            "ancho": 895,
+            "alto": 1120,
+            "alt": "Tres cajas blancas de distinto tamaño vistas desde arriba, cada una con una banda de lazo tricolor."
+          }
         }
       }
     },
@@ -329,7 +432,16 @@
         "arte": {
           "codigo": "I02",
           "descripcion": "Lazo 3D ondulando a todo el ancho sobre azul noche",
-          "pendiente": true
+          "imagen": {
+            "base": "/arte/i02-oscuro",
+            "anchos": [
+              768,
+              1493
+            ],
+            "ancho": 1493,
+            "alto": 640,
+            "alt": "Un lazo azul, blanco y rojo ondulando a todo el ancho sobre azul noche."
+          }
         }
       }
     }

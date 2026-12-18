@@ -11,6 +11,20 @@
   z-index: -1;
 }
 
+/* Degradado del lado del texto: la fotografía respira a la derecha y el texto se lee a la izquierda */
+.pruebaFondo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(11 18 32 / 0.94) 0%, rgb(11 18 32 / 0.78) 38%, rgb(11 18 32 / 0.1) 72%);
+}
+
+@media (max-width: 63.99rem) {
+  .pruebaFondo::after {
+    background: linear-gradient(180deg, rgb(11 18 32 / 0.9) 0%, rgb(11 18 32 / 0.7) 60%, rgb(11 18 32 / 0.4) 100%);
+  }
+}
+
 /* ---------- Públicos: tríptico ---------- */
 .publicos {
   position: relative;
@@ -238,6 +252,24 @@
   z-index: -1;
 }
 
+.escenaFondo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(11 18 32 / 0.9) 0%, rgb(11 18 32 / 0.62) 40%, transparent 70%);
+}
+
+.invertida .escenaFondo::after {
+  background: linear-gradient(270deg, rgb(11 18 32 / 0.9) 0%, rgb(11 18 32 / 0.62) 40%, transparent 70%);
+}
+
+@media (max-width: 63.99rem) {
+  .escenaFondo::after,
+  .invertida .escenaFondo::after {
+    background: linear-gradient(180deg, rgb(11 18 32 / 0.88) 0%, rgb(11 18 32 / 0.55) 100%);
+  }
+}
+
 .escenaRejilla {
   display: grid;
   gap: var(--espacio-12);
@@ -346,6 +378,13 @@
   position: absolute;
   inset: 0;
   z-index: -1;
+}
+
+.constanciaFondo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgb(11 18 32 / 0.92) 0%, rgb(11 18 32 / 0.6) 42%, transparent 70%);
 }
 
 .constanciaCinta {
@@ -604,6 +643,14 @@
   position: absolute;
   inset: 0;
   z-index: -1;
+}
+
+/* El lazo cruza la imagen: un velo central deja leer el titular */
+.cierreFondo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 60% 55% at 50% 50%, rgb(11 18 32 / 0.8), rgb(11 18 32 / 0.25) 75%, transparent);
 }
 
 .cierreCinta {

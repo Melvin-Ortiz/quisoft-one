@@ -14,9 +14,11 @@ export function Llamado({ datos }: { datos: BloqueLlamado["datos"] }) {
           <Pieza arte={datos.arte} llenar tamanos="100vw" />
         </div>
       ) : null}
-      <div className={e.cierreCinta}>
-        <Cinta forma="onda" />
-      </div>
+      {datos.arte?.imagen ? null : (
+        <div className={e.cierreCinta}>
+          <Cinta forma="onda" />
+        </div>
+      )}
       <div className={`${inicio.interior} ${e.cierreCuerpo}`} data-revelar>
         <h2 className={e.cierreTitular}>{datos.titulo}</h2>
         {datos.texto ? <p className={inicio.bajadaSeccion}>{datos.texto}</p> : null}
