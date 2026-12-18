@@ -1,0 +1,34 @@
+.cinta {
+  display: block;
+  width: 100%;
+  height: clamp(120px, 16vw, 240px);
+  overflow: visible;
+  pointer-events: none;
+}
+
+.cinta :global(.cinta-traza) {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: butt;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.azul { color: var(--azul-lazo-oscuro); }
+.blanco { color: #ffffff; }
+.rojo { color: var(--rojo-detalle); }
+
+.brillo { color: rgb(255 255 255 / 0.55); }
+
+.claro .azul { color: var(--azul-q); }
+.claro .blanco { color: #c3cde0; }
+
+.ramas {
+  height: 150px;
+}
+
+@media (max-width: 63.99rem) {
+  .ramas {
+    display: none;
+  }
+}

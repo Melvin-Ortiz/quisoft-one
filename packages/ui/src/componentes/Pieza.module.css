@@ -1,0 +1,125 @@
+.pieza {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.imagen {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/*
+ * Marcador de pieza pendiente: una lámina de plano técnico (cuadrícula fina y marcas de esquina)
+ * que toma sus colores del tono de la sección, para que la composición se lea como diseño y no como hueco.
+ */
+.marcador {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 8rem;
+  display: grid;
+  place-content: center;
+  gap: var(--espacio-2);
+  text-align: center;
+  padding: var(--espacio-4);
+  color: var(--texto);
+  background:
+    linear-gradient(color-mix(in srgb, var(--texto) 7%, transparent) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, color-mix(in srgb, var(--texto) 7%, transparent) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(120% 90% at 15% 0%, color-mix(in srgb, var(--acento) 22%, transparent), transparent 60%),
+    linear-gradient(160deg, color-mix(in srgb, var(--texto) 13%, var(--fondo)), color-mix(in srgb, var(--texto) 5%, var(--fondo)));
+}
+
+/* Marcas de esquina */
+.marcador::before,
+.marcador::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border: 2px solid color-mix(in srgb, var(--texto) 35%, transparent);
+}
+
+.marcador::before {
+  top: 12px;
+  left: 12px;
+  border-right: 0;
+  border-bottom: 0;
+}
+
+.marcador::after {
+  right: 12px;
+  bottom: 12px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.codigo {
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-weight: 500;
+  font-size: var(--texto-xl);
+  letter-spacing: 0.08em;
+}
+
+.descripcion {
+  font-size: var(--texto-xs);
+  max-width: 30ch;
+  margin-inline: auto;
+  color: var(--texto-suave);
+}
+
+.aviso {
+  display: block;
+  width: fit-content;
+  margin: 0.75rem auto 0;
+  font-family: var(--fuente-mono, ui-monospace, monospace);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid #3a4560;
+  background: rgb(19 28 46 / 0.8);
+  color: #c9d2e3;
+}
+
+/* Telón de fondo: llena su contenedor */
+.llenar {
+  position: absolute;
+  inset: 0;
+}
+
+.llenar .imagen {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Marcador de telón: atmósfera de estudio hecha en código (haces de luz y vidrio), sin cuadrícula */
+.marcadorFondo {
+  background:
+    radial-gradient(60% 70% at 78% 18%, var(--m1, rgb(120 160 235 / 0.26)), transparent 65%),
+    radial-gradient(50% 60% at 8% 100%, var(--m2, rgb(59 111 212 / 0.2)), transparent 70%),
+    repeating-linear-gradient(104deg, transparent 0 90px, rgb(255 255 255 / 0.028) 90px 91px, transparent 91px 210px),
+    linear-gradient(170deg, #101a2f, #0a111f 70%);
+  color: #cfd7e6;
+  place-content: start end;
+  text-align: right;
+  padding: var(--espacio-6);
+}
+
+.marcadorFondo::before,
+.marcadorFondo::after {
+  display: none;
+}
+
+.marcadorFondo .codigo {
+  font-size: var(--texto-sm);
+  opacity: 0.7;
+}
+
+.marcadorFondo .descripcion {
+  margin-inline: auto 0;
+  max-width: 44ch;
+  opacity: 0.6;
+}

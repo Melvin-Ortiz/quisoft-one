@@ -9,49 +9,415 @@
     {
       "tipo": "heroe",
       "datos": {
+        "rotulo": "Software a la medida · República Dominicana",
         "titular": "Lo que construimos funciona y se queda funcionando.",
         "bajada": "Software a la medida para empresas dominicanas. Entendemos tu proceso antes de escribir código, y cada sistema deja constancia de lo que pasa.",
         "llamados": [
-          { "texto": "Pide un diagnóstico", "enlace": "/solicitar", "estilo": "principal" },
-          { "texto": "Mira los sistemas", "enlace": "/productos", "estilo": "secundario" }
-        ]
+          {
+            "texto": "Pide un diagnóstico",
+            "enlace": "/solicitar",
+            "estilo": "principal"
+          },
+          {
+            "texto": "Mira los sistemas",
+            "enlace": "/productos",
+            "estilo": "secundario"
+          }
+        ],
+        "arte": {
+          "codigo": "I01",
+          "descripcion": "Fotograma del héroe, isotipo 3D sobre azul noche",
+          "imagen": {
+            "base": "/marca/isotipo-3d-oscuro",
+            "anchos": [
+              480,
+              800
+            ],
+            "ancho": 800,
+            "alto": 800,
+            "alt": "Isotipo de Quisoft One: una Q con el mapa de República Dominicana y un lazo azul, blanco y rojo."
+          }
+        },
+        "escenario": {
+          "codigo": "I01",
+          "escritorio": {
+            "base": "/arte/i01-oscuro-escritorio",
+            "anchos": [
+              768,
+              1344
+            ],
+            "ancho": 1344,
+            "alto": 756,
+            "alt": ""
+          },
+          "movil": {
+            "base": "/arte/i01-oscuro-movil",
+            "anchos": [
+              600,
+              895
+            ],
+            "ancho": 895,
+            "alto": 1120,
+            "alt": ""
+          }
+        },
+        "prueba": "MOFIS · en producción desde marzo de 2026 · 15 usuarios a la vez"
       }
     },
     {
-      "tipo": "prueba",
+      "tipo": "pruebaProducto",
       "datos": {
+        "rotulo": "MOFIS · En producción",
+        "titular": "De horas a minutos.",
         "texto": "Una de las fiduciarias más grandes del país usa MOFIS activamente. Sus conciliaciones pasaron de horas a minutos.",
-        "cifra": "De horas a minutos",
-        "fuente": "MOFIS, en producción desde marzo de 2026"
+        "cifras": [
+          {
+            "valor": 11,
+            "unidad": "meses",
+            "etiqueta": "de desarrollo"
+          },
+          {
+            "valor": 15,
+            "unidad": "usuarios",
+            "etiqueta": "a la vez, con auditoría"
+          },
+          {
+            "texto": "2026",
+            "unidad": "desde marzo",
+            "etiqueta": "en producción, con uso diario"
+          }
+        ],
+        "fuente": "MOFIS ERP, sistema de gestión para fiduciarias.",
+        "captura": {
+          "codigo": "C01",
+          "descripcion": "Captura real de MOFIS: conciliación bancaria, con datos de ejemplo"
+        },
+        "enlace": {
+          "texto": "Ver el caso MOFIS",
+          "enlace": "/casos/mofis",
+          "estilo": "secundario"
+        },
+        "fondo": {
+          "codigo": "I03",
+          "descripcion": "Fondo cinematográfico: hojas de vidrio como libros contables alineados, azul noche",
+          "imagen": {
+            "base": "/arte/i03-oscuro",
+            "anchos": [
+              768,
+              1280
+            ],
+            "ancho": 1280,
+            "alto": 800,
+            "alt": "Borde de un bloque enorme de papel contable con un lazo azul, blanco y rojo entre dos hojas."
+          }
+        }
       }
     },
     {
-      "tipo": "tarjetas",
+      "tipo": "publicos",
       "datos": {
-        "titulo": "Para quién trabajamos",
-        "tarjetas": [
+        "rotulo": "Para quién trabajamos",
+        "titulo": "Cada negocio entra por su puerta.",
+        "bajada": "Tres formas de empezar, según el tamaño de tu operación y lo que te cuesta hoy un error.",
+        "publicos": [
           {
             "etiqueta": "Empresas",
             "titulo": "Sistemas para operaciones donde un error cuesta dinero.",
             "texto": "Si tu operación corre en un sistema viejo, en Excel o en un parche para la factura electrónica, lo ordenamos por etapas sin apagar lo que funciona.",
+            "puntos": [
+              "Diagnóstico pagado con alcance, arquitectura y precio cerrado de la primera fase.",
+              "Accesos por rol y registro de quién hizo qué y cuándo, listos para auditoría.",
+              "Facturación electrónica (e-CF) integrada con un proveedor certificado por la DGII."
+            ],
+            "prueba": "Prueba: MOFIS, en producción desde marzo de 2026.",
             "enlace": "/soluciones/empresas",
-            "llamado": "Agenda un diagnóstico"
+            "llamado": "Agenda un diagnóstico",
+            "arte": {
+              "codigo": "I04-A",
+              "descripcion": "Bodegón claro para empresas: libro mayor y papel alineado",
+              "imagen": {
+                "base": "/arte/i04-a-claro",
+                "anchos": [
+                  600,
+                  895
+                ],
+                "ancho": 895,
+                "alto": 1120,
+                "alt": "Tres libros mayores azules apilados en escalera con un lazo tricolor cayendo por los escalones."
+              }
+            }
           },
           {
             "etiqueta": "Firmas de servicios",
             "titulo": "Tu proceso, hecho sistema, sin perder tu forma de trabajar.",
             "texto": "Trabajamos con firmas que manejan dinero y documentos de terceros. Empezamos por un módulo chico y crecemos contigo.",
+            "puntos": [
+              "Conciliaciones, cartas, estados de cuenta y reportes que hoy haces a mano, hechos por el sistema.",
+              "IA que lee facturas y documentos, siempre con revisión de tu equipo.",
+              "Tus datos son tuyos: respaldos, accesos con registro y entrega completa si decides irte."
+            ],
+            "prueba": "Prueba: MOFIS en una fiduciaria y el sitio de CN Asesoría Contable.",
             "enlace": "/soluciones/firmas",
-            "llamado": "Cuéntanos tu proceso"
+            "llamado": "Cuéntanos tu proceso",
+            "arte": {
+              "codigo": "I04-B",
+              "descripcion": "Bodegón claro para firmas: carpetas blancas en fila",
+              "imagen": {
+                "base": "/arte/i04-b-claro",
+                "anchos": [
+                  600,
+                  895
+                ],
+                "ancho": 895,
+                "alto": 1120,
+                "alt": "Hilera de carpetas blancas de archivo con una adelantada y atada con un lazo tricolor."
+              }
+            }
           },
           {
             "etiqueta": "Pymes y emprendedores",
             "titulo": "Empieza hoy, con precio y alcance claros.",
             "texto": "Paquetes cerrados para vender por WhatsApp, llevar tu negocio en orden y estar listo para la factura electrónica.",
+            "puntos": [
+              "Precio fijo publicado, sin sorpresas.",
+              "Entrega en 5 a 15 días hábiles, según el paquete.",
+              "Cuando tu negocio crezca, el sistema crece contigo."
+            ],
+            "prueba": "Prueba: Koontar en vivo y los sistemas de comercio de Quisoft (Viewi, Trakeo).",
             "enlace": "/soluciones/pymes",
-            "llamado": "Ver paquetes"
+            "llamado": "Ver paquetes",
+            "arte": {
+              "codigo": "I04-C",
+              "descripcion": "Bodegón claro para pymes: caja blanca con cinta",
+              "imagen": {
+                "base": "/arte/i04-c-claro",
+                "anchos": [
+                  600,
+                  895
+                ],
+                "ancho": 895,
+                "alto": 1120,
+                "alt": "Caja blanca de archivo rodeada por una banda de lazo tricolor, junto a tarjetas y un lino."
+              }
+            }
           }
         ]
+      }
+    },
+    {
+      "tipo": "sistemas",
+      "datos": {
+        "rotulo": "Sistemas",
+        "titulo": "Lo que ya construimos.",
+        "bajada": "Cada sistema muestra su estado real. Nada en desarrollo se presenta como disponible.",
+        "sistemas": [
+          {
+            "nombre": "Koontar",
+            "familia": "Finanzas personales",
+            "estado": "En vivo",
+            "linea": "Finanzas personales para República Dominicana: presupuesto, metas, deudas, inversiones y el SAN dominicano.",
+            "enlace": "/productos/koontar",
+            "dispositivo": "navegador",
+            "captura": {
+              "codigo": "C01",
+              "descripcion": "Captura real de Koontar, con datos de ejemplo"
+            },
+            "fondo": {
+              "codigo": "I08-A",
+              "descripcion": "Telón atmosférico de Koontar",
+              "imagen": {
+                "base": "/arte/i08-a-oscuro",
+                "anchos": [
+                  768,
+                  1344
+                ],
+                "ancho": 1344,
+                "alto": 756,
+                "alt": "Placas azules escalonadas como un gráfico de barras con un lazo tricolor recorriéndolas."
+              }
+            },
+            "matiz": "azul"
+          },
+          {
+            "nombre": "Viewi CRM",
+            "familia": "Comercio y pedidos",
+            "estado": "En desarrollo",
+            "linea": "Ventas por WhatsApp, pedidos y entregas en un solo lugar, con panel, portal y app del mensajero.",
+            "enlace": "/productos/viewi",
+            "dispositivo": "escritorio",
+            "captura": {
+              "codigo": "C01",
+              "descripcion": "Captura real de Viewi, con datos de ejemplo"
+            },
+            "fondo": {
+              "codigo": "I08-B",
+              "descripcion": "Telón atmosférico de Viewi CRM",
+              "imagen": {
+                "base": "/arte/i08-b-oscuro",
+                "anchos": [
+                  768,
+                  1344
+                ],
+                "ancho": 1344,
+                "alto": 756,
+                "alt": "Arcos de yeso azul con un lazo tricolor ondulando por el piso."
+              }
+            },
+            "matiz": "noche"
+          },
+          {
+            "nombre": "Trakeo",
+            "familia": "Comercio y pedidos",
+            "estado": "En desarrollo",
+            "linea": "Seguimiento de pedidos en 8 estados, con una instancia propia por negocio.",
+            "enlace": "/productos/trakeo",
+            "dispositivo": "celular",
+            "captura": {
+              "codigo": "C01",
+              "descripcion": "Captura real de Trakeo, con datos de ejemplo"
+            },
+            "fondo": {
+              "codigo": "I08-C",
+              "descripcion": "Telón atmosférico de Trakeo",
+              "imagen": {
+                "base": "/arte/i08-c-oscuro",
+                "anchos": [
+                  768,
+                  1344
+                ],
+                "ancho": 1344,
+                "alto": 756,
+                "alt": "Camino de ocho marcadores de acero unidos por un lazo tricolor."
+              }
+            },
+            "matiz": "acero"
+          }
+        ],
+        "enlace": {
+          "texto": "Ver todos los sistemas",
+          "enlace": "/productos",
+          "estilo": "secundario"
+        }
+      }
+    },
+    {
+      "tipo": "constancia",
+      "datos": {
+        "rotulo": "Constancia",
+        "titular": "Cada acción queda registrada.",
+        "texto": "Todo sistema que construimos registra quién hizo qué y cuándo. Cuando alguien pregunta, la respuesta está ahí.",
+        "puntos": [],
+        "arte": {
+          "codigo": "I05",
+          "descripcion": "Escena «constancia»: fila de piezas de vidrio con la cinta, sobre azul noche",
+          "imagen": {
+            "base": "/arte/i05-oscuro",
+            "anchos": [
+              768,
+              1344
+            ],
+            "ancho": 1344,
+            "alto": 756,
+            "alt": "Hilera de bloques de vidrio esmerilado recorrida por un lazo tricolor en perspectiva."
+          }
+        },
+        "registrosRotulo": "Registro de ejemplo",
+        "registros": [
+          {
+            "hora": "09:14:02",
+            "actor": "Analista",
+            "accion": "Cargó el estado de cuenta de enero"
+          },
+          {
+            "hora": "09:14:41",
+            "actor": "Sistema",
+            "accion": "Conciliación automática: 312 de 318 partidas"
+          },
+          {
+            "hora": "09:22:10",
+            "actor": "Supervisora",
+            "accion": "Revisó 6 diferencias y las aprobó"
+          },
+          {
+            "hora": "09:22:58",
+            "actor": "Contabilidad",
+            "accion": "Cerró el periodo y generó el reporte"
+          },
+          {
+            "hora": "09:23:05",
+            "actor": "Sistema",
+            "accion": "Registró quién hizo cada cambio y cuándo"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "paquetes",
+      "datos": {
+        "rotulo": "Paquetes",
+        "titulo": "Paquetes con precio y alcance claros.",
+        "bajada": "Para pymes y emprendedores que quieren empezar hoy. Sabes qué recibes, cuánto cuesta y cuándo te lo entregamos.",
+        "paquetes": [
+          {
+            "codigo": "C1",
+            "nombre": "WhatsApp en Orden",
+            "para": "Para quien vende por WhatsApp personal.",
+            "precio": "RD$9,900",
+            "entrega": "5 días hábiles",
+            "enlace": "/tienda/c1"
+          },
+          {
+            "codigo": "C2",
+            "nombre": "WhatsApp que Vende",
+            "para": "Para negocios con más de 30 chats al día.",
+            "precio": "RD$29,900",
+            "entrega": "10 días hábiles",
+            "enlace": "/tienda/c2"
+          },
+          {
+            "codigo": "C3",
+            "nombre": "Control del Negocio",
+            "para": "Para quien lleva ventas en cuaderno o Excel.",
+            "precio": "RD$35,000",
+            "entrega": "15 días hábiles",
+            "enlace": "/tienda/c3"
+          },
+          {
+            "codigo": "C4",
+            "nombre": "Listo para e-CF",
+            "para": "Para pequeños negocios que facturarán electrónico.",
+            "precio": "RD$9,900",
+            "entrega": "5 días hábiles",
+            "enlace": "/tienda/c4"
+          },
+          {
+            "codigo": "C5",
+            "nombre": "Presencia que Vende",
+            "para": "Para negocios sin presencia en Google.",
+            "precio": "RD$22,000",
+            "entrega": "10 días hábiles",
+            "enlace": "/tienda/c5"
+          }
+        ],
+        "enlace": {
+          "texto": "Ver la tienda",
+          "enlace": "/tienda",
+          "estilo": "principal"
+        },
+        "arte": {
+          "codigo": "I09",
+          "descripcion": "Bodegón claro: caja blanca envuelta por el lazo",
+          "imagen": {
+            "base": "/arte/i09-claro",
+            "anchos": [
+              600,
+              895
+            ],
+            "ancho": 895,
+            "alto": 1120,
+            "alt": "Tres cajas blancas de distinto tamaño vistas desde arriba, cada una con una banda de lazo tricolor."
+          }
+        }
       }
     },
     {
@@ -59,7 +425,24 @@
       "datos": {
         "titulo": "Cuéntanos qué proceso te quita más tiempo.",
         "texto": "El diagnóstico sale con alcance, arquitectura y precio cerrado de la primera fase.",
-        "boton": { "texto": "Pide un diagnóstico", "enlace": "/solicitar" }
+        "boton": {
+          "texto": "Pide un diagnóstico",
+          "enlace": "/solicitar"
+        },
+        "arte": {
+          "codigo": "I02",
+          "descripcion": "Lazo 3D ondulando a todo el ancho sobre azul noche",
+          "imagen": {
+            "base": "/arte/i02-oscuro",
+            "anchos": [
+              768,
+              1493
+            ],
+            "ancho": 1493,
+            "alto": 640,
+            "alt": "Un lazo azul, blanco y rojo ondulando a todo el ancho sobre azul noche."
+          }
+        }
       }
     }
   ]

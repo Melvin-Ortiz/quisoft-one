@@ -4,6 +4,11 @@ import { Prueba } from "./Prueba";
 import { Tarjetas } from "./Tarjetas";
 import { Llamado } from "./Llamado";
 import { Texto } from "./Texto";
+import { PruebaProducto } from "./PruebaProducto";
+import { Publicos } from "./Publicos";
+import { Sistemas } from "./Sistemas";
+import { Constancia } from "./Constancia";
+import { Paquetes } from "./Paquetes";
 
 /**
  * Pinta la lista de bloques de una página.
@@ -22,6 +27,16 @@ export function Bloques({ bloques }: { bloques: Bloque[] }) {
           }
           case "prueba":
             return <Prueba key={i} datos={b.datos} />;
+          case "pruebaProducto":
+            return <PruebaProducto key={i} datos={b.datos} />;
+          case "publicos":
+            return <Publicos key={i} datos={b.datos} />;
+          case "sistemas":
+            return <Sistemas key={i} datos={b.datos} />;
+          case "constancia":
+            return <Constancia key={i} datos={b.datos} />;
+          case "paquetes":
+            return <Paquetes key={i} datos={b.datos} />;
           case "tarjetas":
             return <Tarjetas key={i} datos={b.datos} />;
           case "llamado":
